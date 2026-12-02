@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import "./BallLanding.css";
 
-const BIO = "andrew frazier. software engineer in san francisco. i build backend systems and make music in ableton.";
+const BIO = "andrew frazier. software engineer in san francisco. i build ai agents and tools for making music.";
 const PALETTE = [
   ["#000000", "#ffffff"],
   ["#163cff", "#ffffff"],
