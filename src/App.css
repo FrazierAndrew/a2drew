@@ -273,7 +273,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 36px 0; }
   .site-identity h1 { font-size: 33px; }
   .site-location { font-size: 11px; }
   .site-utilities { align-items: stretch; }
-  .site-utilities .now-playing { width: 100%; }
+  .site-utilities .np { width: 100%; }
   .utility-buttons { justify-content: flex-end; }
   .site-nav { margin-top: 24px; gap: 19px; row-gap: 16px; }
   .login-shell { margin-left: 0; }
