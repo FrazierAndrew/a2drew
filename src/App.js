@@ -678,7 +678,7 @@ function App() {
             <div className="block c0 hello-block">
               <p className="section-label">About</p>
               <p className="intro-lede">
-                I’m a software engineer in San Francisco. I build backend systems and make music in Ableton.
+                I’m a software engineer in San Francisco. I build AI agents and tools for making music.
               </p>
               <p>
                 For my work history, see my <a href="/Andrew_Resume.pdf">résumé</a>.

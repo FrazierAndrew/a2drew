@@ -57,44 +57,40 @@ export default function NowPlaying() {
     setElapsed(time);
   };
 
+  const played = duration ? Math.min(100, (elapsed / duration) * 100) : 0;
+  const started = playing || elapsed > 0;
+
   return (
-    <section className="now-playing" aria-label="Music player">
-      <div className="now-playing-main">
-        <a className="now-playing-art" href={track.spotify} target="_blank" rel="noopener noreferrer"
-          aria-label={`Open ${track.title} by ${track.artist} on Spotify`}>
-          <img src={track.artwork} alt="" width="48" height="48" />
-        </a>
-        <div className="now-playing-track">
-          <span className="now-playing-label">On repeat</span>
-          <a className="now-playing-title" href={track.spotify} target="_blank" rel="noopener noreferrer">
+    <section className={`np${playing ? " is-playing" : ""}`} aria-label="Music player">
+      <button className="np-art" type="button" onClick={toggle}
+        aria-label={playing ? `Pause ${track.title}` : `Play ${track.title}`}>
+        <img src={track.artwork} alt="" width="44" height="44" />
+        <span className="np-glyph" aria-hidden="true">
+          {playing ? (
+            <svg viewBox="0 0 12 12" width="12" height="12"><path d="M3 2h2v8H3zm4 0h2v8H7z" fill="currentColor" /></svg>
+          ) : (
+            <svg viewBox="0 0 12 12" width="12" height="12"><path d="M3.5 2 10 6l-6.5 4Z" fill="currentColor" /></svg>
+          )}
+        </span>
+      </button>
+      <div className="np-meta">
+        <div className="np-line">
+          <a className="np-title" href={track.spotify} target="_blank" rel="noopener noreferrer">
             {track.title}
           </a>
-          <span className="now-playing-artist">{track.artist}</span>
+          <span className="np-time" aria-hidden="true">
+            {started ? formatTime(elapsed) : formatTime(duration)}
+          </span>
         </div>
-        <button className="now-playing-toggle" type="button" onClick={toggle}
-          aria-label={playing ? `Pause ${track.title}` : `Play ${track.title}`}>
-          {playing ? (
-            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
-              <path d="M6 4h3v12H6zm5 0h3v12h-3z" fill="currentColor" />
-            </svg>
-          ) : (
-            <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true">
-              <path d="m7 4 9 6-9 6Z" fill="currentColor" />
-            </svg>
-          )}
-        </button>
-      </div>
-      <div className="now-playing-timeline">
-        <span className="now-playing-time" aria-hidden="true">{formatTime(elapsed)}</span>
-        <input className="now-playing-seek" type="range" min="0" max={duration || 1}
+        <span className="np-artist">{track.artist}</span>
+        <input className="np-seek" type="range" min="0" max={duration || 1}
           step="0.1" value={Math.min(elapsed, duration || 1)} disabled={!duration || failed}
           onChange={seek} aria-label="Playback position"
           aria-valuetext={`${formatTime(elapsed)} of ${formatTime(duration)}`}
-          style={{ "--played": `${duration ? Math.min(100, elapsed / duration * 100) : 0}%` }} />
-        <span className="now-playing-time" aria-hidden="true">{formatTime(duration)}</span>
+          style={{ "--played": `${played}%` }} />
+        {failed && <p className="np-error" role="status">Audio unavailable. <a href={track.spotify}
+          target="_blank" rel="noopener noreferrer">Spotify</a></p>}
       </div>
-      {failed && <p className="now-playing-error" role="status">Audio unavailable. <a href={track.spotify}
-        target="_blank" rel="noopener noreferrer">Listen on Spotify</a></p>}
       <audio ref={audioRef} src={track.audio} preload="metadata"
         onLoadedMetadata={readDuration} onDurationChange={readDuration}
         onTimeUpdate={(event) => setElapsed(event.currentTarget.currentTime)}
