@@ -14,6 +14,12 @@ const links = [
 
 const projects = [
   {
+    title: "Fieldbook",
+    description: "A personal collection of interactive guides to philosophy, writing, piano, and trails around Heber Valley.",
+    cta: "Open Fieldbook",
+    href: "/fieldbook/",
+  },
+  {
     title: "careplan-generator",
     description:
       "Generates patient care plans from pharmacy records. Built with FastAPI and SQLite, with PDF import, duplicate checks, and CSV export.",
