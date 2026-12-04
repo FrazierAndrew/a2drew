@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import "./BallLanding.css";
 
-const BALL_TEXT = "Hi I am Andrew Frazier, one of many, but the only one born in Portland Oregon in 1999";
+const BALL_TEXT = "Hi I am Andrew Frazier, this is what a bad user experience feels like";
 const PALETTE = [
   ["#000000", "#ffffff"],
   ["#163cff", "#ffffff"],
