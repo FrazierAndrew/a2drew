@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import "./BallLanding.css";
 
-const BALL_TEXT = "Andrew Frazier Andrew Frazier Andrew Frazier Andrew Frazier Andrew Frazier Andrew Frazier Andrew Frazier";
+const BALL_TEXT = "Hi I am Andrew Frazier, one of many, but the only one born in Portland Oregon in 1999";
 const PALETTE = [
   ["#000000", "#ffffff"],
   ["#163cff", "#ffffff"],
@@ -12,7 +12,7 @@ const PALETTE = [
   ["#ff6a00", "#ffffff"],
   ["#ff4fa3", "#19000c"],
 ];
-const GRAVITY = 1600; // CSS pixels per second squared
+const GRAVITY = 3200; // CSS pixels per second squared
 const TAU = Math.PI * 2;
 const clamp = (n, low, high) => Math.max(low, Math.min(high, n));
 const font = (size) => `400 ${size}px "Helvetica Neue", Helvetica, Arial, sans-serif`;
