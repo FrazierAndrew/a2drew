@@ -12,6 +12,7 @@ const PALETTE = [
   ["#ff6a00", "#ffffff"],
   ["#ff4fa3", "#19000c"],
 ];
+const GRAVITY = 1600; // CSS pixels per second squared
 const TAU = Math.PI * 2;
 const clamp = (n, low, high) => Math.max(low, Math.min(high, n));
 const font = (size) => `400 ${size}px "Helvetica Neue", Helvetica, Arial, sans-serif`;
@@ -178,7 +179,7 @@ export default function BallLanding({ onEnter }) {
           else settling = true;
         }
         if (!drag && !pinch && !settling && !motion.matches) {
-          vy += 400 * seconds;
+          vy += GRAVITY * seconds;
           x += vx * seconds;
           y += vy * seconds;
           if (x < outerRadius) {
@@ -195,9 +196,13 @@ export default function BallLanding({ onEnter }) {
             y = outerRadius;
             vy = Math.abs(vy) * 0.94;
           } else if (y > height - outerRadius) {
-            impact(Math.PI / 2, vy, time);
             y = height - outerRadius;
-            vy = Math.abs(vy) > 28 ? -Math.abs(vy) * 0.94 : 0;
+            if (vy > Math.max(28, GRAVITY * seconds * 2)) {
+              impact(Math.PI / 2, vy, time);
+              vy = -vy * 0.94;
+            } else {
+              vy = 0;
+            }
             vx *= Math.pow(0.971, step);
           }
           vx *= Math.pow(0.999, step);
