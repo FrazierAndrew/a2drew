@@ -15,45 +15,33 @@ const links = [
 const projects = [
   {
     title: "Fieldbook",
-    description: "A personal collection of interactive guides to philosophy, writing, piano, and trails around Heber Valley.",
-    cta: "Open Fieldbook",
+    description: "Interactive field guides",
     href: "/fieldbook/",
   },
   {
     title: "careplan-generator",
-    description:
-      "Generates patient care plans from pharmacy records. Built with FastAPI and SQLite, with PDF import, duplicate checks, and CSV export.",
-    cta: "View code",
+    description: "Care plans from pharmacy records",
     href: "https://github.com/FrazierAndrew/careplan-generator",
-    flag: "FastAPI · SQLite",
   },
   {
     title: "phone-agent",
-    description:
-      "A Twilio phone service for booking medical appointments. Collects patient details, checks addresses, and emails a confirmation.",
-    cta: "View code",
+    description: "Appointment booking by phone",
     href: "https://github.com/FrazierAndrew/phone-agent",
   },
   {
     title: "mp3-to-claude",
-    description:
-      "Analyzes an audio library and exports tempo, key, loudness, and other track data as JSON or CSV.",
-    cta: "View code",
+    description: "Audio library analysis",
     href: "https://github.com/FrazierAndrew/mp3-to-claude",
   },
   {
     title: "stem-lab",
-    description:
-      "Splits a track into six stems and maps its tempo, key, and sections. Includes a guide to rebuilding the arrangement in Ableton.",
-    cta: "View code",
+    description: "Stem separation and track analysis",
     href: "https://github.com/FrazierAndrew/stem-lab",
     planHref: "/example-plan.html",
   },
   {
     title: "ll-mem",
-    description:
-      "An experiment in chatbot memory. Stores conversation details in SQLite and tracks recurring patterns over time.",
-    cta: "View code",
+    description: "Long-term chatbot memory",
     href: "https://github.com/FrazierAndrew/ll-mem",
   },
 ];
@@ -679,7 +667,7 @@ function App() {
           <hr />
         </div>
 
-        <div className="body-columns" id="work">
+        <div className="body-columns">
           <div className="left-col">
             <div className="block c0 hello-block">
               <p className="section-label">About</p>
@@ -716,51 +704,24 @@ function App() {
 
           </div>
 
-          <div className="right-col">
-            <div className="project-heading">
-              <p className="section-label">Code</p>
-              <h2 className="col-title">Projects</h2>
-            </div>
-            <div className="project-masonry">
-              {projects.map((project, index) => (
-                <div
-                  className="block project-card"
-                  key={project.title}
-                >
-                  <div className="project-card-topline">
-                    <p className="project-index">
-                      {String(index + 1).padStart(2, "0")}
-                    </p>
-                    {project.flag && (
-                      <span className="new-flag">{project.flag}</span>
-                    )}
-                  </div>
-                  <h3>{project.title}</h3>
-                  <p className="project-description">{project.description}</p>
-                  <p className="cta-row">
-                    <a
-                      className="cta-button"
-                      href={project.href || "#contact"}
-                      target={project.href ? "_blank" : undefined}
-                      rel={project.href ? "noopener noreferrer" : undefined}
-                    >
-                      {project.cta}
-                    </a>
+          <section className="right-col" id="work" aria-labelledby="projects-title">
+            <h2 className="col-title" id="projects-title">Projects</h2>
+            <ul className="project-list">
+              {projects.map((project) => (
+                <li key={project.title}>
+                  <a href={project.href} target="_blank" rel="noopener noreferrer">
+                    {project.title}
+                  </a>
+                  <span>
+                    {project.description}
                     {project.planHref && (
-                      <a
-                        className="cta-button plan-button"
-                        href={project.planHref}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        Example plan
-                      </a>
+                      <> · <a href={project.planHref} target="_blank" rel="noopener noreferrer">Example plan</a></>
                     )}
-                  </p>
-                </div>
+                  </span>
+                </li>
               ))}
-            </div>
-          </div>
+            </ul>
+          </section>
         </div>
 
         <div className="block c2 hotkeys-block">
