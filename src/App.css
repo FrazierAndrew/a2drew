@@ -100,6 +100,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 36px 0; }
   font-size: 11px;
   padding: 3px 0;
 }
+a.utility-button, a.utility-button:visited { color: var(--muted); text-decoration: none; }
 .utility-button:hover { color: var(--ink); }
 .site-nav { display: flex; align-items: center; flex-wrap: wrap; gap: 22px; margin-top: 30px; }
 .site-nav > a { font-size: 12px; font-weight: 500; text-decoration: none; }
@@ -152,10 +153,10 @@ hr { border: 0; border-top: 1px solid var(--line); margin: 36px 0; }
 .project-list span { color: var(--muted); }
 .project-list a { text-decoration: underline; text-underline-offset: 3px; }
 .hotkeys-block, .tools-block { margin-top: 46px; padding-top: 26px; border-top: 1px solid var(--line); }
-.hotkeys-block > h3, .tools-block > h3 { font-size: 18px; letter-spacing: -.025em; margin-bottom: 22px; }
+.hotkeys-block > h2, .tools-block > h2 { font-size: 18px; letter-spacing: -.025em; margin-bottom: 22px; }
 .hotkeys-intro { color: var(--muted); font-size: 12px; }
 .hotkeys-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
-.hotkey-group h4 { color: var(--muted); font-size: 11px; margin-bottom: 16px; font-weight: 500; }
+.hotkey-group h3 { color: var(--muted); font-size: 11px; margin-bottom: 16px; font-weight: 500; }
 .hotkey-group ul { list-style: none; margin: 0; padding: 0; }
 .hotkey-group li { display: flex; align-items: baseline; gap: 10px; margin-bottom: 12px; line-height: 1.5; }
 .combo { flex-shrink: 0; white-space: nowrap; }

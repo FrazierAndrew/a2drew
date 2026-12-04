@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import App from "./App";
 
-export default function OriginalSite() {
+export default function OriginalSite({ macHacksOpen }) {
   useEffect(() => {
     // Honor existing bookmark links after the original site finishes loading.
     const target = document.getElementById(window.location.hash.slice(1));
@@ -12,7 +12,7 @@ export default function OriginalSite() {
     }
     if (target) target.scrollIntoView();
     else window.scrollTo(0, 0);
-  }, []);
+  }, [macHacksOpen]);
 
-  return <App />;
+  return <App macHacksOpen={macHacksOpen} />;
 }

@@ -129,6 +129,53 @@ const bucketList = [
   },
 ];
 
+function MacHacksView() {
+  return (
+    <main className="bucket-view" id="mac-hacks">
+      <a href="#site" className="revert-btn">&larr; Back</a>
+      <h1 className="bucket-title">Mac hacks</h1>
+      <section className="hotkeys-block">
+        <p className="section-label">On my Mac</p>
+        <h2>Keyboard shortcuts</h2>
+        <div className="hotkeys-cols">
+          {hotkeyGroups.map((group) => (
+            <div className="hotkey-group" key={group.title}>
+              <h3>{group.title}</h3>
+              <ul>
+                {group.keys.map((k) => (
+                  <li key={k.desc}>
+                    <span className="combo">
+                      {k.combo.map((part, i) => (
+                        <span key={i}>
+                          {i > 0 && <span className="plus">+</span>}
+                          <kbd>{part}</kbd>
+                        </span>
+                      ))}
+                    </span>
+                    <span className="hotkey-desc">{k.desc}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="tools-block">
+        <p className="section-label">Daily use</p>
+        <h2>Mac apps</h2>
+        <ul className="tools-list">
+          {powerTools.map((tool) => (
+            <li key={tool.name}>
+              <b>{tool.name}</b> &mdash; {tool.desc}
+            </li>
+          ))}
+        </ul>
+      </section>
+    </main>
+  );
+}
+
 function BucketListView({ onRevert }) {
   const doneCount = bucketList.filter((item) => item.done).length;
   const allOtherBucketItemsComplete = bucketList
@@ -454,7 +501,7 @@ function PrivacyView({ health, onClose }) {
   );
 }
 
-function App() {
+function App({ macHacksOpen }) {
   const [theme, setTheme] = useState(() => {
     if (typeof window === "undefined") return "light";
     return window.localStorage.getItem("site-theme") || "light";
@@ -541,6 +588,8 @@ function App() {
     window.localStorage.setItem("site-username", nextUsername);
   };
 
+  if (macHacksOpen) return <MacHacksView />;
+
   if (bucketOpen) {
     return <BucketListView onRevert={() => setBucketOpen(false)} />;
   }
@@ -616,6 +665,7 @@ function App() {
               >
                 Bucket list
               </button>
+              <a className="utility-button" href="#mac-hacks">Mac hacks</a>
             </div>
           </div>
         </header>
@@ -722,45 +772,6 @@ function App() {
               ))}
             </ul>
           </section>
-        </div>
-
-        <div className="block c2 hotkeys-block">
-          <p className="section-label">On my Mac</p>
-          <h3>Keyboard shortcuts</h3>
-          <div className="hotkeys-cols">
-            {hotkeyGroups.map((group) => (
-              <div className="hotkey-group" key={group.title}>
-                <h4>{group.title}</h4>
-                <ul>
-                  {group.keys.map((k) => (
-                    <li key={k.desc}>
-                      <span className="combo">
-                        {k.combo.map((part, i) => (
-                          <span key={i}>
-                            {i > 0 && <span className="plus">+</span>}
-                            <kbd>{part}</kbd>
-                          </span>
-                        ))}
-                      </span>
-                      <span className="hotkey-desc">{k.desc}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <div className="block c5 tools-block">
-          <p className="section-label">Daily use</p>
-          <h3>Mac apps</h3>
-          <ul className="tools-list">
-            {powerTools.map((tool) => (
-              <li key={tool.name}>
-                <b>{tool.name}</b> &mdash; {tool.desc}
-              </li>
-            ))}
-          </ul>
         </div>
 
         <hr />
