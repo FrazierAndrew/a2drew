@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import "./BallLanding.css";
 
-const BIO = "andrew frazier. software engineer in san francisco. i build ai agents and tools for making music.";
+const BALL_TEXT = "Andrew Frazier Andrew Frazier Andrew Frazier Andrew Frazier Andrew Frazier Andrew Frazier Andrew Frazier";
 const PALETTE = [
   ["#000000", "#ffffff"],
   ["#163cff", "#ffffff"],
@@ -53,7 +53,7 @@ export default function BallLanding({ onEnter }) {
       radius = baseRadius * scale;
       outerRadius = radius + fontSize * 0.5;
       ctx.font = font(fontSize);
-      const chars = Array.from(BIO);
+      const chars = Array.from(BALL_TEXT);
       const gap = fontSize * 0.75;
       const available = TAU * radius - gap;
       const widths = chars.map((char) => ctx.measureText(char).width);
@@ -110,7 +110,7 @@ export default function BallLanding({ onEnter }) {
     };
 
     const pop = () => {
-      particles = BIO.split(" ").map((word, i, words) => {
+      particles = BALL_TEXT.split(" ").map((word, i, words) => {
         const angle = rotation + i / words.length * TAU;
         return {
           word, x: x + Math.cos(angle) * radius,
@@ -404,7 +404,7 @@ export default function BallLanding({ onEnter }) {
     <main className="ball-landing" ref={stageRef} aria-label="Andrew Frazier home">
       <canvas ref={canvasRef} aria-hidden="true" />
       <button className="ball-hit-area" ref={ballRef} type="button"
-        aria-label={BIO} aria-describedby="ball-instructions" />
+        aria-label={BALL_TEXT} aria-describedby="ball-instructions" />
       <p id="ball-instructions" className="ball-instructions">
         Drag and throw the circle. Its bounces change the background color.
         Use arrow keys to move it, or Space to bounce and change color.
