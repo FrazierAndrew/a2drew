@@ -711,7 +711,16 @@ function App({ macHacksOpen }) {
             <div className="block c0 hello-block">
               <p className="section-label">About</p>
               <p className="intro-lede">
-                I’m a software engineer in San Francisco. I build AI agents and tools for making music.
+                I hand-wrote Java code for a few years at the University of Washington, then
+                hand-typed code for Microsoft, now{" "}
+                <a
+                  href="https://open.spotify.com/artist/6Jsvb6OyiHyz2kCTWmnz9O?si=rLtCJy3VQ6WRZgzg3sL9rw"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  I make music
+                </a>
+                , work on startups, and freak out about ai
               </p>
               <p>
                 For my work history, see my <a href="/Andrew_Resume.pdf">résumé</a>.
