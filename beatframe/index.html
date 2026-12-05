@@ -14,9 +14,9 @@
 <audio id="audio" aria-label="Preview soundtrack" controls preload="auto"></audio>
 </section>
 <section class="controls"><h2>Visual design</h2>
-<fieldset id="design"><label for="style">Pattern</label><select id="style"><option value="tunnel">Tunnel</option><option value="rings">Rings</option><option value="spectrum">Spectrum</option></select>
+<fieldset id="design"><label for="style">Pattern</label><select id="style"><option value="spectrum" selected>Spectrum</option><option value="tunnel">Tunnel</option><option value="rings">Rings</option></select>
 <label for="palette">Palette</label><select id="palette"><option value="ember">Ember</option><option value="ice">Ice</option><option value="violet">Violet</option></select>
-<label for="energy">Reactivity</label><input type="range" id="energy" min="0.25" max="2" step="0.05" value="1">
+<label for="energy">Reactivity</label><input type="range" id="energy" min="0.25" max="3" step="0.05" value="1.75">
 <form id="direction"><label for="request">Design direction</label><p id="hint">Try “ice rings” or “more reactive”.</p><div class="command"><input id="request" aria-describedby="hint" autocomplete="off"><button>Apply</button></div></form>
 </fieldset>
 <div class="export"><button id="render" disabled>Export MP4</button><button id="cancel" hidden>Cancel</button><a id="download" hidden>Download MP4</a></div>
