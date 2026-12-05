@@ -34,3 +34,7 @@ button:focus-visible,a:focus-visible{outline-color:#454796}
 .card .bookmark{border-radius:0}.cardfoot{border-color:#c8c0b1}
 .list .cardbody{padding-left:12px}
 @media(max-width:650px){.manual-poster{grid-template-columns:1fr}.poster-type{padding:23px 22px 12px}.manual-poster h1{font-size:clamp(46px,10.3vw,65px);max-width:15ch}.manual-poster h1 em{display:inline}.manual-poster img{height:clamp(146px,43vw,225px);object-position:center 48%}.brand{font-size:34px}.bar{height:63px}.cardbody{padding-inline:2px}.list .cardbody{padding-right:42px}}
+
+.parent-site{width:min(1390px,92%);margin:auto;padding-top:6px}
+.parent-site a{display:inline-flex;align-items:center;gap:6px;min-height:28px;color:#34346f;font:600 13px/1.3 "Courier New",monospace}
+.parent-site a:hover,.parent-site a:focus-visible{text-decoration:underline;text-underline-offset:3px}
