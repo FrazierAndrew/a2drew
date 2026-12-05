@@ -38,3 +38,4 @@ button:focus-visible,a:focus-visible{outline-color:#454796}
 .parent-site{width:min(1390px,92%);margin:auto;padding-top:6px}
 .parent-site a{display:inline-flex;align-items:center;gap:6px;min-height:28px;color:#34346f;font:600 13px/1.3 "Courier New",monospace}
 .parent-site a:hover,.parent-site a:focus-visible{text-decoration:underline;text-underline-offset:3px}
+.card .rating{position:relative;z-index:2;margin:0 0 14px}
