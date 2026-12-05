@@ -1,0 +1,37 @@
+:root {color-scheme:dark;font:16px/1.5 "Helvetica Neue",Arial,sans-serif;background:#101316;color:#f1f2eb}
+* {box-sizing:border-box}
+body {margin:0}
+main {max-width:1300px;margin:auto;padding:clamp(20px,4vw,60px)}
+a {color:inherit}
+.back {color:#c2c6c6;text-decoration:none}
+header {margin:38px 0 26px}
+h1,h2,p {margin:0}
+h1 {font-size:clamp(36px,6vw,76px);line-height:1;letter-spacing:-.065em}
+h1 span {color:#afb9b9;font-weight:400}
+header p {color:#bcc4c3;margin-top:12px}
+.workspace {display:grid;grid-template-columns:minmax(0,2.3fr) minmax(245px,1fr);gap:clamp(18px,3vw,48px);align-items:start}
+.monitor {min-width:0}
+canvas {width:100%;height:auto;display:block;border:1px solid #353a39;background:#0b0e10}
+.transport,.export,.command {display:flex;gap:12px;align-items:center}
+.transport {margin:16px 0}
+#track {color:#c2c6c6;overflow-wrap:anywhere}
+button,select,input,.load,#download {font:inherit}
+button,select,.load,#request,#download {border:1px solid #515959;background:#1d2325;color:inherit;border-radius:5px;padding:7px 11px}
+button,select,.load {cursor:pointer}
+:focus-visible,.load:focus-within {outline:2px solid #ff9a6a;outline-offset:3px}
+.load {position:relative;flex:none}
+.load input {position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}
+audio {width:100%}
+fieldset {border:0;padding:0;margin:0;min-width:0}
+fieldset label {display:block;margin:16px 0 5px;color:#d4d9d6}
+select,input[type=range] {width:100%}
+input[type=range] {accent-color:#ff996c}
+h2 {font-size:22px;letter-spacing:-.035em}
+#hint,#status {color:#bac3c0;font-size:14px}
+#hint {margin-bottom:8px}
+#request {width:100%;min-width:0}
+.export {border-top:1px solid #353a39;margin-top:24px;padding-top:18px;flex-wrap:wrap}
+#render,#download {background:#ffc39e;color:#201811;border-color:transparent;font-weight:600}
+#status {margin-top:10px}
+button:disabled {opacity:.48;cursor:default}
+@media(max-width:760px){.workspace{grid-template-columns:1fr}header{margin:26px 0 20px}.controls{padding-bottom:25px}}
