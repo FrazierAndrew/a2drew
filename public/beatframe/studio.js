@@ -17,6 +17,37 @@ const mime = window.MediaRecorder && canvas.captureStream &&
     .find(type => MediaRecorder.isTypeSupported(type));
 let context, analyser, audioOutput, recording, sourceUrl, filename, ready = false;
 
+const barCount = 64;
+const levels = new Float32Array(barCount);
+const averageLevels = new Float32Array(barCount);
+const spectrumDb = new Float32Array(2048);
+let spectrumAnalyser, binEdges, previousTime = null;
+
+function resetSpectrum() {
+  levels.fill(0);
+  averageLevels.fill(0);
+  previousTime = null;
+}
+
+function updateSpectrum(time, gain) {
+  const dt = Math.min(.1, Math.max(0, time - (previousTime ?? time - 1 / 60)));
+  previousTime = time;
+  spectrumAnalyser.getFloatFrequencyData(spectrumDb);
+  for (let i = 0; i < barCount; i++) {
+    let peakDb = -Infinity;
+    for (let bin = binEdges[i]; bin < Math.max(binEdges[i] + 1, binEdges[i + 1]); bin++) {
+      peakDb = Math.max(peakDb, spectrumDb[bin]);
+    }
+    const level = Math.max(0, (peakDb + 78) / 65);
+    // Emphasize a hit relative to the recent level in its own frequency band.
+    const rise = Math.max(0, level - averageLevels[i]);
+    averageLevels[i] += (level - averageLevels[i]) * (1 - Math.exp(-dt / .22));
+    const target = Math.min(1, gain * (.36 * level ** 2 + 1.65 * rise));
+    const response = target > levels[i] ? .012 : .065;
+    levels[i] += (target - levels[i]) * (1 - Math.exp(-dt / response));
+  }
+}
+
 function resetDownload() {
   if (download.hasAttribute("href")) URL.revokeObjectURL(download.href);
   download.removeAttribute("href");
@@ -35,11 +66,14 @@ function paint() {
   ctx.save();
   ctx.translate(width / 2, height / 2);
   if (style.value === "spectrum") {
-    for (let i = 0; i < 64; i++) {
-      const frequency = Math.round(2 ** (i / 7));
-      const amplitude = bands[Math.min(511, frequency)] / 255;
-      const bar = 12 + 24 * Math.sin(i / 64 * Math.PI) + amplitude * gain * 144;
-      ctx.fillStyle = 'hsl(' + (warm + (cool - warm) * i / 64) + ' 90% 64%)';
+    const idle = audio.paused && time === 0;
+    if (spectrumAnalyser && !idle) updateSpectrum(time, gain);
+    for (let i = 0; i < barCount; i++) {
+      const preview = .08 + .23 * Math.sin(i * .17 + 1) ** 2 + .11 * Math.cos(i * 1.3) ** 2;
+      const level = idle ? preview : levels[i];
+      const bar = 2 + level * height * .46;
+      const hue = warm + (cool - warm) * i / (barCount - 1);
+      ctx.fillStyle = 'hsl(' + hue + ' 95% ' + (42 + 34 * level) + '%)';
       ctx.fillRect(i * 17 - 540, -bar, 11, bar * 2);
     }
   } else {
@@ -85,6 +119,14 @@ function startAudioGraph() {
     analyser.fftSize = 1024;
     audioOutput = context.createMediaStreamDestination();
     const source = context.createMediaElementSource(audio);
+    spectrumAnalyser = context.createAnalyser();
+    spectrumAnalyser.fftSize = spectrumDb.length * 2;
+    spectrumAnalyser.smoothingTimeConstant = .12;
+    const binHz = context.sampleRate / spectrumAnalyser.fftSize;
+    const highHz = Math.min(16000, context.sampleRate / 2);
+    binEdges = Array.from({length: barCount + 1}, (_, i) =>
+      Math.round(35 * (highHz / 35) ** (i / barCount) / binHz));
+    source.connect(spectrumAnalyser);
     source.connect(analyser);
     analyser.connect(context.destination);
     analyser.connect(audioOutput);
@@ -103,6 +145,7 @@ function setBusy(busy) {
 function loadTrack(url, name) {
   audio.pause();
   ready = false;
+  resetSpectrum();
   setBusy(false);
   resetDownload();
   if (sourceUrl?.startsWith("blob:")) URL.revokeObjectURL(sourceUrl);
@@ -135,6 +178,7 @@ audio.addEventListener("play", () => {
   startAudioGraph().catch(() => status("Could not start the audio. Pause and try again."));
   queuePaint();
 });
+audio.addEventListener("seeking", resetSpectrum);
 audio.addEventListener("seeked", queuePaint);
 byId("design").addEventListener("input", paint);
 byId("direction").addEventListener("submit", event => {
