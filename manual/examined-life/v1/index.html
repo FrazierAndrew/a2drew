@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="/manual/"><title>The Examined Life · First edition</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="examined-life/v1/seminar.css"></head><body>
+<header><div class="bar"><a class="brand" href="./">Manual</a><a href="examined-life/">Edition history</a><a href="./#guide/philosophy">Current edition</a></div></header><main id="main"></main>
+<script src="examined-life/v1/guide.js"></script><script src="examined-life/v1/seminar.js"></script><script>
+const main=document.querySelector('main'), key='fieldbook.saved';
+function stored(){try{return new Set(JSON.parse(localStorage.getItem(key)) || [])}catch{return new Set()}}
+let saved=stored();
+const icon=()=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"/></svg>';
+const esc=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+philosophyPage(archivedGuide);
+main.querySelector('[data-save]').onclick=event=>{
+  saved=stored();if(saved.has('philosophy'))saved.delete('philosophy');else saved.add('philosophy');
+  try{localStorage.setItem(key,JSON.stringify([...saved]));event.currentTarget.innerHTML=icon()+' '+(saved.has('philosophy')?'Saved':'Save guide')}catch{event.currentTarget.textContent='Saving unavailable'}
+};
+</script></body></html>
