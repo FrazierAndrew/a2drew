@@ -24,35 +24,14 @@ const projects = [
     href: "/manual/",
   },
   {
-    title: "careplan-generator",
-    description: "Care plans from pharmacy records",
-    href: "https://github.com/FrazierAndrew/careplan-generator",
-  },
-  {
-    title: "phone-agent",
-    description: "Appointment booking by phone",
-    href: "https://github.com/FrazierAndrew/phone-agent",
-  },
-  {
     title: "beatframe",
     href: "/beatframe/",
     description: "Turns songs into beat-synced geometric animations",
   },
   {
-    title: "mp3-to-claude",
-    description: "Audio library analysis",
-    href: "https://github.com/FrazierAndrew/mp3-to-claude",
-  },
-  {
     title: "stem-lab",
     description: "Stem separation and track analysis",
-    href: "https://github.com/FrazierAndrew/stem-lab",
     planHref: "/example-plan.html",
-  },
-  {
-    title: "ll-mem",
-    description: "Long-term chatbot memory",
-    href: "https://github.com/FrazierAndrew/ll-mem",
   },
 ];
 
