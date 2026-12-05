@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101316"><title>beatframe studio · Andrew Frazier</title>
+<link rel="stylesheet" href="studio.css"><script src="studio.js" defer></script>
+</head>
+<body><main>
+<a class="back" href="/#work">← Projects</a>
+<header><h1>beatframe<span> studio</span></h1><p>Turn an audio track into a reactive music video.</p></header>
+<div class="workspace"><section class="monitor" aria-label="Video preview">
+<canvas id="visual" width="1280" height="720" aria-label="Audio-reactive geometric animation"></canvas>
+<div class="transport"><label class="load">Load audio<input id="file" type="file" accept="audio/*,.wav,.mp3,.m4a,.flac,.ogg,.aiff"></label><span id="track">Choose a track to start</span></div>
+<audio id="audio" aria-label="Preview soundtrack" controls preload="auto"></audio>
+</section>
+<section class="controls"><h2>Visual design</h2>
+<fieldset id="design"><label for="style">Pattern</label><select id="style"><option value="tunnel">Tunnel</option><option value="rings">Rings</option><option value="spectrum">Spectrum</option></select>
+<label for="palette">Palette</label><select id="palette"><option value="ember">Ember</option><option value="ice">Ice</option><option value="violet">Violet</option></select>
+<label for="energy">Reactivity</label><input type="range" id="energy" min="0.25" max="2" step="0.05" value="1">
+<form id="direction"><label for="request">Design direction</label><p id="hint">Try “ice rings” or “more reactive”.</p><div class="command"><input id="request" aria-describedby="hint" autocomplete="off"><button>Apply</button></div></form>
+</fieldset>
+<div class="export"><button id="render" disabled>Export MP4</button><button id="cancel" hidden>Cancel</button><a id="download" hidden>Download MP4</a></div>
+<p id="status" role="status">Audio stays in your browser.</p>
+</section></div>
+</main></body></html>

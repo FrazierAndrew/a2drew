@@ -30,6 +30,7 @@ const projects = [
   },
   {
     title: "beatframe",
+    href: "/beatframe/",
     description: "Turns songs into beat-synced geometric animations",
   },
   {
