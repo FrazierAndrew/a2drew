@@ -17,7 +17,7 @@ window.addGuides=items=>{const ids=new Set(guides().map(g=>g.id));for(const g of
 const categories=['All items','Explore','Create','Learn','Life admin'];
 const themes={'Explore':['compass','#c6d3bf'],'Create':['create','#dcc3a9'],'Learn':['learn','#c9d6dc'],'Life admin':['life','#d2c9d5']};
 const photoIds=['hiking','piano','blog','acting','philosophy'];
-const types={running:'Interactive trail map',hiking:'Trail guide',piano:'Keyboard lessons',blog:'Writing workshop',acting:'Practice guide',speak:'Speaking course',auto:'Coverage guide'};
+const types={running:'Interactive trail map',hiking:'Trail guide',piano:'Keyboard lessons',blog:'Writing workshop',acting:'Practice guide',auto:'Coverage guide'};
 const cover=g=>photoIds.includes(g.id)?'<img class="cover" alt="" src="images/'+g.id+'.jpg">':'<div class="cover illustration" style="--tint:'+(themes[g.category]||themes.Learn)[1]+'">'+icon((themes[g.category]||themes.Learn)[0])+'</div>';
 const chip=g=>'<span class="chip '+({'Learn':'learn','Create':'create','Life admin':'life'}[g.category]||'')+'">'+esc(g.category)+'</span>';
 const saveLabel=g=>esc((saved.has(g.id)?'Unsave ':'Save ')+g.title);
@@ -25,7 +25,6 @@ function card(g){return '<article class="card">'+cover(g)+'<button class="bookma
 const main=document.querySelector('main');
 function savedPage(){return location.hash==='#saved'}
 function results(){const all=guides().filter(g=>!savedPage()||saved.has(g.id));const filtered=all.filter(g=>(category==='All items'||g.category===category)&&[g.title,g.description,g.category].join(' ').toLowerCase().includes(query.toLowerCase().trim()));document.querySelector('.count').textContent=filtered.length+' '+(filtered.length===1?'guide':'guides');const grid=document.querySelector('.grid');grid.className='grid '+layout;grid.innerHTML=filtered.length?filtered.map(card).join(''):'<p class="empty">'+(savedPage()&&!all.length?'Use the bookmark on any guide to save it here.':'No guides match this search.')+'</p>'}
-let reportGuide=null, practiceLabel='At your desk';
 function researchSection(section, index) {
   const paragraphs = (section.paragraphs || []).map(text => '<p>' + esc(text) + '</p>').join('');
   const refs = (section.refs || []).filter(([, url]) => /^https:\/\//.test(url)).map(([title, url]) =>
@@ -35,8 +34,8 @@ function researchSection(section, index) {
     section.rows.map(row => '<tr><th scope="row">' + esc(row[0]) + '</th>' +
       row.slice(1).map(cell => '<td>' + esc(cell) + '</td>').join('') + '</tr>').join('') +
     '</tbody></table></div>' : '';
-  const notebookKey = (reportGuide && reportGuide !== 'blog' ? reportGuide : 'blog') + '.lesson.' + index;
-  const practice = section.practice ? '<div class="writing-practice"><h3>' + esc(practiceLabel) + '</h3><p>' +
+  const notebookKey = 'blog.lesson.' + index;
+  const practice = section.practice ? '<div class="writing-practice"><h3>At your desk</h3><p>' +
     esc(section.practice[0]) + '</p><p><strong>Check your work.</strong> ' + esc(section.practice[1]) +
     '</p><details><summary>Open your notebook</summary><label for="draft-' + index +
     '">Your draft · saved in this browser</label><textarea id="draft-' + index +
@@ -50,7 +49,6 @@ function researchSection(section, index) {
 }
 function researchPage(g) {
   const report = g.research;
-  reportGuide = g.id; practiceLabel = report.practiceLabel || 'At your desk';
   const chapterList = report.sections.map((section, index) =>
     '<button type="button" data-chapter="' + index + '">' + esc(section.title) + '</button>').join('');
   return '<article class="report"><a class="back" href="#">Collection / ' + esc(g.title) + '</a>' +
