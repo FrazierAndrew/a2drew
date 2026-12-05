@@ -1,0 +1,39 @@
+name: Update document archive
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'public/archive/**'
+      - 'scripts/archive-index.cjs'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: publish-archive
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: node scripts/archive-index.cjs
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: published
+      - name: Update the published collection
+        run: |
+          rsync -a --delete public/archive/ published/archive/
+          cd published
+          git add -- archive
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -m "Update document archive"
+            git push origin HEAD:gh-pages
+          fi
+      - name: Rebuild GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"

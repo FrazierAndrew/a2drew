@@ -21,3 +21,14 @@ build before the November 16 polish are also saved on the branches
 Run locally with `npm ci` then `npm start`. `npm run build` creates the static
 production files. `npm run deploy` builds and publishes to the `gh-pages`
 branch used by GitHub Pages, including the custom-domain `public/CNAME` file.
+
+## Archive
+
+The Projects page links to `/archive/`. Use **Manage files** on the shelf to
+open the source folder on GitHub. With repository write access, upload, rename,
+replace, or delete files and commit the change to main. The Archive workflow
+updates the shelf on GitHub Pages. Each document gets a link and a title from
+its filename. For a custom title, collection, or page count, edit
+`public/archive/details.json`; optional cover JPEGs in `public/archive/covers/`
+use the document's filename stem. Local starts and production builds also
+regenerate the catalog.

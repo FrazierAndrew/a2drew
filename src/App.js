@@ -14,6 +14,11 @@ const links = [
 
 const projects = [
   {
+    title: "Archive",
+    description: "My collection of essays, field guides, and music lessons",
+    href: "/archive/",
+  },
+  {
     title: "Manual",
     description: "Deep dives into random thoughts I've had",
     href: "/manual/",
