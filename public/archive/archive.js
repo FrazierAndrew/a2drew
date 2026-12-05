@@ -13,6 +13,7 @@ function element(tag, className, text) {
 }
 
 function card(doc) {
+  const item = element("div", "item");
   const link = element("a", "card");
   link.href = "files/" + encodeURIComponent(doc.name);
   const mount = element("div", "mount");
@@ -27,7 +28,9 @@ function card(doc) {
   }
   link.append(mount, element("span", "subject", doc.collection),
     element("h2", "", doc.title), element("span", "meta", [doc.type, doc.pages && doc.pages + " pages"].filter(Boolean).join(" · ")));
-  return link;
+  item.append(link);
+  if (window.Rating) item.insertAdjacentHTML("beforeend", window.Rating.html("archive:" + doc.name, doc.title));
+  return item;
 }
 
 function render() {
