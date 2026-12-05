@@ -14,9 +14,9 @@ const links = [
 
 const projects = [
   {
-    title: "Fieldbook",
-    description: "Interactive field guides",
-    href: "/fieldbook/",
+    title: "Manual",
+    description: "Deep dives into random thoughts I've had",
+    href: "/manual/",
   },
   {
     title: "careplan-generator",
