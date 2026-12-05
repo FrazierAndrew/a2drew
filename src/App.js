@@ -3,7 +3,7 @@ import NowPlaying from "./NowPlaying";
 import "./App.css";
 
 const links = [
-  { label: "Résumé", href: "/Andrew_Resume.pdf", variant: "primary" },
+  { label: "Resume", href: "/Andrew_Resume.pdf", variant: "primary" },
   { label: "GitHub", href: "https://github.com/FrazierAndrew" },
   {
     label: "LinkedIn",
@@ -15,7 +15,7 @@ const links = [
 const projects = [
   {
     title: "Archive",
-    description: "My collection of essays, field guides, and music lessons",
+    description: "A bunch of documents I've had agents write",
     href: "/archive/",
   },
   {
@@ -24,13 +24,19 @@ const projects = [
     href: "/manual/",
   },
   {
-    title: "beatframe",
-    href: "/beatframe/",
-    description: "Turns songs into beat-synced geometric animations",
+    title: "News",
+    description: "The AI and tech stories from the last 90 days worth knowing",
+    href: "/news/",
   },
   {
-    title: "stem-lab",
+    title: "Visuals",
+    href: "/beatframe/",
+    description: "Turns songs into beat-synced geometric animations, very elementary",
+  },
+  {
+    title: "Stems",
     description: "Stem separation and track analysis",
+    href: "https://github.com/FrazierAndrew/stem-lab",
     planHref: "/example-plan.html",
   },
 ];
@@ -603,7 +609,7 @@ function App({ macHacksOpen }) {
           <a href="#top">Home</a>
           <a href="#work">Projects</a>
           <a href="#music">Music</a>
-          <a href="/Andrew_Resume.pdf">Résumé</a>
+          <a href="/Andrew_Resume.pdf">Resume</a>
           <a href="#bottom">Contact</a>
         </nav>
         <p className="sidebar-note">San Francisco, CA</p>
@@ -711,32 +717,31 @@ function App({ macHacksOpen }) {
             <div className="block c0 hello-block">
               <p className="section-label">About</p>
               <p className="intro-lede">
-                I hand-wrote Java code for a few years at the University of Washington, then
-                hand-typed code for Microsoft, now{" "}
+                University taught me to write code on paper. Microsoft paid me to write it on a
+                computer. Now I talk with agents, and{" "}
                 <a
                   href="https://open.spotify.com/artist/6Jsvb6OyiHyz2kCTWmnz9O?si=rLtCJy3VQ6WRZgzg3sL9rw"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  I make music
+                  make music
                 </a>
-                , work on startups, and freak out about ai
               </p>
               <p>
-                For my work history, see my <a href="/Andrew_Resume.pdf">résumé</a>.
+                For my work history, see my <a href="/Andrew_Resume.pdf">resume</a>.
               </p>
             </div>
 
             <div className="block c3 resume-block">
               <h3>
-                Résumé
+                Resume
                 <a className="resume-open" href="/Andrew_Resume.pdf" target="_blank" rel="noopener noreferrer">
                   Open PDF
                 </a>
               </h3>
               <p>Backend systems, reliability, and AI applications.</p>
               <details className="resume-preview">
-                <summary>Preview résumé</summary>
+                <summary>Preview resume</summary>
                 <object
                   aria-label="Andrew Frazier resume"
                   data="/Andrew_Resume.pdf#toolbar=0&navpanes=0&scrollbar=0&view=FitH"
@@ -744,7 +749,7 @@ function App({ macHacksOpen }) {
                 >
                   <p>
                     Your browser can't show the PDF inline.{" "}
-                    <a href="/Andrew_Resume.pdf">Download the résumé</a> instead.
+                    <a href="/Andrew_Resume.pdf">Download the resume</a> instead.
                   </p>
                 </object>
               </details>
@@ -753,7 +758,7 @@ function App({ macHacksOpen }) {
           </div>
 
           <section className="right-col" id="work" aria-labelledby="projects-title">
-            <h2 className="col-title" id="projects-title">Projects</h2>
+            <h2 className="col-title" id="projects-title">Various Tings</h2>
             <ul className="project-list">
               {projects.map((project) => (
                 <li key={project.title}>
@@ -842,7 +847,7 @@ function WebsiteHealthDashboard({ health }) {
       setStats((current) => ({
         ...current,
         resumeHovers: current.resumeHovers + 1,
-        events: ["Résumé link hovered", ...current.events].slice(0, 3),
+        events: ["Resume link hovered", ...current.events].slice(0, 3),
       }));
     };
 
@@ -1053,7 +1058,7 @@ function WebsiteHealthDashboard({ health }) {
           <strong>{stats.wiggles}</strong>
         </div>
         <div className="health-check ok">
-          <span>Résumé hovers</span>
+          <span>Resume hovers</span>
           <strong>{stats.resumeHovers}</strong>
         </div>
         <div className="health-check ok">
