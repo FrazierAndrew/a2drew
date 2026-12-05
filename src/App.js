@@ -29,6 +29,10 @@ const projects = [
     href: "https://github.com/FrazierAndrew/phone-agent",
   },
   {
+    title: "beatframe",
+    description: "Turns songs into beat-synced geometric animations",
+  },
+  {
     title: "mp3-to-claude",
     description: "Audio library analysis",
     href: "https://github.com/FrazierAndrew/mp3-to-claude",
@@ -759,9 +763,13 @@ function App({ macHacksOpen }) {
             <ul className="project-list">
               {projects.map((project) => (
                 <li key={project.title}>
-                  <a href={project.href} target="_blank" rel="noopener noreferrer">
-                    {project.title}
-                  </a>
+                  {project.href ? (
+                    <a href={project.href} target="_blank" rel="noopener noreferrer">
+                      {project.title}
+                    </a>
+                  ) : (
+                    <strong>{project.title}</strong>
+                  )}
                   <span>
                     {project.description}
                     {project.planHref && (

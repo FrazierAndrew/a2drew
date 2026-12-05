@@ -149,7 +149,7 @@ a.utility-button, a.utility-button:visited { color: var(--muted); text-decoratio
   font-size: 14px;
   line-height: 1.45;
 }
-.project-list li > a { font-weight: 550; }
+.project-list li > a, .project-list li > strong { font-weight: 550; }
 .project-list span { color: var(--muted); }
 .project-list a { text-decoration: underline; text-underline-offset: 3px; }
 .hotkeys-block, .tools-block { margin-top: 46px; padding-top: 26px; border-top: 1px solid var(--line); }
