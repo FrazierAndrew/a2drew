@@ -100,20 +100,23 @@ function setBusy(busy) {
   render.disabled = busy || !ready || !mime;
 }
 
-file.addEventListener("change", () => {
-  const selected = file.files[0];
-  if (!selected) return;
+function loadTrack(url, name) {
   audio.pause();
   ready = false;
   setBusy(false);
   resetDownload();
-  if (sourceUrl) URL.revokeObjectURL(sourceUrl);
-  filename = selected.name.replace(/\.[^.]+$/, "") || "beatframe";
-  byId("track").textContent = selected.name;
-  sourceUrl = URL.createObjectURL(selected);
+  if (sourceUrl?.startsWith("blob:")) URL.revokeObjectURL(sourceUrl);
+  filename = name.replace(/\.[^.]+$/, "") || "beatframe";
+  byId("track").textContent = name;
+  sourceUrl = url;
   audio.src = sourceUrl;
   status("Loading audio…");
   paint();
+}
+
+file.addEventListener("change", () => {
+  const selected = file.files[0];
+  if (selected) loadTrack(URL.createObjectURL(selected), selected.name);
 });
 
 audio.addEventListener("loadedmetadata", () => {
@@ -210,4 +213,4 @@ byId("cancel").addEventListener("click", () => stopExport("Export canceled."));
 document.addEventListener("visibilitychange", () => {
   if (document.hidden && recording) stopExport("Export interrupted. Keep the studio visible and try again.");
 });
-paint();
+loadTrack("pluko-aspring-118.mp3", "pluko_aspring 118[pluko]");
