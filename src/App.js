@@ -46,6 +46,7 @@ const projects = [
   },
   {
     title: "Nuggets",
+    description: "Stuff I'm trying to engrain",
     href: "/nuggets/",
   },
 ];
