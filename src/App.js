@@ -29,6 +29,11 @@ const projects = [
     href: "/news/",
   },
   {
+    title: "Last 24",
+    description: "Major headlines and the posts blowing up on X in the past day",
+    href: "/last-24/",
+  },
+  {
     title: "Visuals",
     href: "/beatframe/",
     description: "Turns songs into beat-synced geometric animations, very elementary",
