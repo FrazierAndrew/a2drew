@@ -168,7 +168,6 @@ a.utility-button, a.utility-button:visited { color: var(--muted); text-decoratio
 .footer > span { margin-right: 14px; }
 .footer a { margin-right: 14px; text-decoration: none; }
 .footer a:hover { text-decoration: underline; }
-.footer .previous-version { display: inline-block; margin-top: 10px; color: var(--muted); }
 
 .bucket-view { max-width: 1160px; min-height: 100vh; margin: 0 auto; padding: 44px 40px 80px; }
 .bucket-title { margin-top: 42px; font-size: clamp(30px, 4vw, 44px); letter-spacing: -.05em; }

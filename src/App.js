@@ -44,6 +44,10 @@ const projects = [
     href: "https://github.com/FrazierAndrew/stem-lab",
     planHref: "/example-plan.html",
   },
+  {
+    title: "Nuggets",
+    href: "/nuggets/",
+  },
 ];
 
 const hotkeyGroups = [
@@ -665,6 +669,7 @@ function App({ macHacksOpen }) {
                 Bucket list
               </button>
               <a className="utility-button" href="#mac-hacks">Mac hacks</a>
+              <a className="utility-button" href="/?version=classic#site">Previous version</a>
             </div>
           </div>
         </header>
@@ -793,7 +798,6 @@ function App({ macHacksOpen }) {
               {link.label}
             </a>
           ))}
-          <a className="previous-version" href="/?version=classic#site">Previous version</a>
         </p>
       </main>
     </div>
