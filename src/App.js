@@ -738,7 +738,7 @@ function App({ macHacksOpen }) {
                 </a>
               </p>
               <p>
-                For my work history, see my <a href="/Andrew_Resume.pdf">resume</a>.
+                See my <a href="/Andrew_Resume.pdf">resume</a>.
               </p>
             </div>
 
