@@ -612,7 +612,6 @@ function App({ macHacksOpen }) {
           <a href="/Andrew_Resume.pdf">Resume</a>
           <a href="#bottom">Contact</a>
         </nav>
-        <p className="sidebar-note">San Francisco, CA</p>
       </aside>
 
       <main className="retro-main" id="top">
@@ -630,7 +629,7 @@ function App({ macHacksOpen }) {
             <path d="M4 12 12 4M4 4h8v8" stroke="currentColor" strokeWidth="1.3" />
           </svg>
         </a>
-        <button className="back-to-ball" type="button" onClick={() => { window.location.hash = ""; }}>
+        <button className="back-to-ball" type="button" onClick={() => { window.location.hash = "ball"; }}>
           back to ball
         </button>
         </div>
@@ -717,8 +716,8 @@ function App({ macHacksOpen }) {
             <div className="block c0 hello-block">
               <p className="section-label">About</p>
               <p className="intro-lede">
-                University taught me to write code on paper. Microsoft paid me to write it on a
-                computer. Now I talk with agents, and{" "}
+                Hi, I used to teach students how to code on a whiteboard, then Microsoft paid me
+                to type it. Currently, I talk to claude and chat. Also,{" "}
                 <a
                   href="https://open.spotify.com/artist/6Jsvb6OyiHyz2kCTWmnz9O?si=rLtCJy3VQ6WRZgzg3sL9rw"
                   target="_blank"
@@ -758,7 +757,7 @@ function App({ macHacksOpen }) {
           </div>
 
           <section className="right-col" id="work" aria-labelledby="projects-title">
-            <h2 className="col-title" id="projects-title">Various Tings</h2>
+            <h2 className="col-title" id="projects-title">Various Stuff</h2>
             <ul className="project-list">
               {projects.map((project) => (
                 <li key={project.title}>
@@ -783,7 +782,7 @@ function App({ macHacksOpen }) {
 
         <hr />
         <p className="footer" id="contact">
-          <span id="bottom">Andrew Frazier · San Francisco</span>
+          <span id="bottom">Andrew Frazier</span>
           {links.map((link) => (
             <a href={link.href} key={link.label}>
               {link.label}

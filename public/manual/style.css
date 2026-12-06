@@ -39,3 +39,37 @@ button:focus-visible,a:focus-visible{outline-color:#454796}
 .parent-site a{display:inline-flex;align-items:center;gap:6px;min-height:28px;color:#34346f;font:600 13px/1.3 "Courier New",monospace}
 .parent-site a:hover,.parent-site a:focus-visible{text-decoration:underline;text-underline-offset:3px}
 .card .rating{position:relative;z-index:2;margin:0 0 14px}
+/* Interview topics */
+.track-picker{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.track-picker button{border:1px solid #c9d2bf;background:#fffefa;color:#3b503c;border-radius:20px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}
+.track-picker button[aria-pressed=true]{background:#3b503c;border-color:#3b503c;color:#fff}
+.interview .method{font-size:15px;color:#586254;border-left:3px solid #ccd4c3;padding-left:14px}
+.skill-list{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid #dde2d6}
+.skill{display:grid;grid-template-columns:minmax(0,1fr) 150px 64px;align-items:center;gap:4px 14px;padding:10px 0;border-bottom:1px solid #e3e7dd}
+.skill label{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;cursor:pointer}
+.skill input{width:17px;height:17px;accent-color:#3b503c;flex-shrink:0}
+.skill small{grid-column:1/-1;padding-left:27px;color:#626b5e;font-size:13.5px;line-height:1.45}
+.skill.known label span{color:#7d8679;text-decoration:line-through;text-decoration-color:#a9b2a3}
+.skill.known .skill-bar span{background:#b7c1ad}
+.skill-bar{display:block;height:8px;background:#e3e8dc;border-radius:4px;overflow:hidden}
+.skill-bar span{display:block;height:100%;background:#758865;border-radius:4px}
+.skill-count{font:13px/1 "Courier New",monospace;color:#586254;text-align:right;white-space:nowrap}
+.known-meter{margin-top:18px;padding-top:14px;border-top:1px solid #ccd4c3;font-size:13px;color:#4e614b}
+.known-meter strong{display:block;font:24px Georgia,serif;color:#252c26}
+.known-meter .skill-bar{margin:8px 0 10px}
+.report-layout aside .known-meter button{border:1px solid #c9d2bf;border-radius:6px;padding:5px 10px;background:#fffefa}
+.study-plan{padding-left:22px;margin:14px 0}
+.study-plan li{margin:0 0 14px;font-size:16.5px;line-height:1.6;color:#3d463b}
+.study-plan strong{display:block;color:#252c26}
+.posting-list{list-style:none;padding:0;margin:14px 0;columns:2 280px;column-gap:28px}
+.posting-list li{break-inside:avoid;margin:0 0 12px;font-size:14px;line-height:1.45}
+.posting-list span{color:#6b7466;font-size:13px}
+.posting-list a{display:block;color:#80452c;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.skill{grid-template-columns:minmax(0,1fr) 54px}.skill-bar{display:none}.skill .skill-bar{display:none}.known-meter .skill-bar{display:block}}
+/* Bar charts inside research guides */
+.bar-caption{font:13px/1.5 "Courier New",monospace!important;color:#586254!important;margin:16px 0 4px!important}
+.bar-list{list-style:none;margin:8px 0 18px;padding:0;border-top:1px solid #dde2d6}
+.bar-list li{display:grid;grid-template-columns:minmax(0,1fr) 170px 52px;align-items:center;gap:3px 14px;padding:8px 0;border-bottom:1px solid #e3e7dd}
+.bar-label{font-weight:600;font-size:15px}
+.bar-list small{grid-column:1/-1;color:#626b5e;font-size:13.5px;line-height:1.45}
+@media(max-width:640px){.bar-list li{grid-template-columns:minmax(0,1fr) 90px 46px}.bar-list .skill-bar{display:block}}
