@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import NowPlaying from "./NowPlaying";
+import Fridge, { fridgeEnabled } from "./Fridge";
 import "./App.css";
 
 const links = [
@@ -619,6 +620,7 @@ function App({ macHacksOpen }) {
           <a href="#top">Home</a>
           <a href="#work">Projects</a>
           <a href="#music">Music</a>
+          {fridgeEnabled && <a href="#fridge">Fridge</a>}
           <a href="/Andrew_Resume.pdf">Resume</a>
           <a href="#bottom">Contact</a>
         </nav>
@@ -790,6 +792,8 @@ function App({ macHacksOpen }) {
             </ul>
           </section>
         </div>
+
+        {fridgeEnabled && <Fridge />}
 
         <hr />
         <p className="footer" id="contact">
