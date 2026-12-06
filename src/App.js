@@ -728,7 +728,7 @@ function App({ macHacksOpen }) {
               <p className="section-label">About</p>
               <p className="intro-lede">
                 Hi, I used to teach students how to code on a whiteboard, then Microsoft paid me
-                to type it. Currently, I talk to claude and chat. Also,{" "}
+                to type it. Currently, I talk to claude and chat. I also{" "}
                 <a
                   href="https://open.spotify.com/artist/6Jsvb6OyiHyz2kCTWmnz9O?si=rLtCJy3VQ6WRZgzg3sL9rw"
                   target="_blank"
