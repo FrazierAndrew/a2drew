@@ -1,0 +1,16 @@
+.mock-link{display:inline-block;padding:.55em 1em;border:1px solid currentColor;border-radius:2em;color:#264b42;text-decoration:none;font-weight:600}
+.mock-link:hover,.mock-link:focus-visible{text-decoration:underline}
+.mock .mock-round{min-width:0}
+.mock .mock-speaker{font-size:.85rem;font-weight:700;color:#415a4d;margin:0 0 .6rem}
+.mock blockquote{margin:1rem 0;padding:1rem 1.3rem;border-left:4px solid #526f60;background:#ecf0e7;font:1.23rem/1.5 Georgia,serif}
+.mock details{border-top:1px solid #c8cfc2;padding:.85rem 0}
+.mock summary,.mock button{cursor:pointer}
+.mock summary,.mock label{font-weight:650}
+.mock label,.mock small{display:block;margin:.8rem 0 .4rem}
+.mock textarea{width:100%;box-sizing:border-box;padding:.8rem;font:inherit;resize:vertical;background:#fffef8;border:1px solid #889688;border-radius:.35rem}
+.mock small{margin:0 0 1.2rem;color:#526052}
+.mock pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.mock select,.mock .mock-next{font:inherit;padding:.55em .8em;border-radius:.4em}
+.mock .mock-next,.mock aside [aria-current=step]{background:#28493c;color:white}
+.mock .mock-next{margin-top:1rem;border:0}
+.mock-transcript{white-space:pre-wrap;overflow-wrap:anywhere}

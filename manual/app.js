@@ -17,7 +17,7 @@ window.addGuides=items=>{const ids=new Set(guides().map(g=>g.id));for(const g of
 const categories=['All items','Explore','Create','Learn','Life admin'];
 const themes={'Explore':['compass','#c6d3bf'],'Create':['create','#dcc3a9'],'Learn':['learn','#c9d6dc'],'Life admin':['life','#d2c9d5']};
 const photoIds=['hiking','piano','blog','acting','philosophy'];
-const types={running:'Interactive trail map',hiking:'Trail guide',piano:'Keyboard lessons',blog:'Writing workshop',acting:'Practice guide',speak:'Speaking course',auto:'Coverage guide'};
+const types={running:'Interactive trail map',hiking:'Trail guide',piano:'Keyboard lessons',blog:'Writing workshop',acting:'Practice guide',speak:'Speaking course',interview:'Skills tracker',market:'Market study',auto:'Coverage guide'};
 const cover=g=>photoIds.includes(g.id)?'<img class="cover" alt="" src="images/'+g.id+'.jpg">':'<div class="cover illustration" style="--tint:'+(themes[g.category]||themes.Learn)[1]+'">'+icon((themes[g.category]||themes.Learn)[0])+'</div>';
 const chip=g=>'<span class="chip '+({'Learn':'learn','Create':'create','Life admin':'life'}[g.category]||'')+'">'+esc(g.category)+'</span>';
 const saveLabel=g=>esc((saved.has(g.id)?'Unsave ':'Save ')+g.title);
@@ -42,8 +42,13 @@ function researchSection(section, index) {
     '">Your draft · saved in this browser</label><textarea id="draft-' + index +
     '" data-notebook="' + notebookKey + '" rows="7">' + esc(read(notebookKey,'')) +
     '</textarea><small role="status"></small></details></div>' : '';
+  const bars = section.bars ? (section.bars.caption ? '<p class="bar-caption">' + esc(section.bars.caption) + '</p>' : '') +
+    '<ul class="bar-list">' + section.bars.rows.map(([label, value, note]) => '<li><span class="bar-label">' + esc(label) +
+    '</span><span class="skill-bar" aria-hidden="true"><span style="width:' + Math.min(100, Math.round(100 * value / (section.bars.max || 100))) +
+    '%"></span></span><span class="skill-count">' + esc(value + (section.bars.suffix ?? '%')) + '</span>' +
+    (note ? '<small>' + esc(note) + '</small>' : '') + '</li>').join('') + '</ul>' : '';
   return '<section class="chapter"><h2 id="section-' + index + '" tabindex="-1">' + esc(section.title) + '</h2>' +
-    (section.intro ? '<p>' + esc(section.intro) + '</p>' : '') + table +
+    (section.intro ? '<p>' + esc(section.intro) + '</p>' : '') + bars + table +
     (section.keyboards && window.renderKeyboards ? window.renderKeyboards(section.keyboards) : '') + paragraphs +
     (section.code ? '<pre><code>' + esc(section.code) + '</code></pre>' : '') +
     practice + (refs ? '<div class="chapter-sources"><strong>Sources</strong>' + refs + '</div>' : '') + '</section>';
@@ -65,6 +70,8 @@ function render(){closeRunningMap();const detail=location.hash.startsWith('#guid
 document.querySelector('#allnav').classList.toggle('active',!savedPage());document.querySelector('#savednav').classList.toggle('active',savedPage());document.title=(g?g.title:savedPage()?'Saved guides':'My collection')+' · Manual';
 if(g?.id==='running'){showRunningGuide(g);return}
 if(g?.id==='philosophy'){philosophyPage(g);return}
+if(g?.id==='fde-interview'){mockInterviewPage();return}
+if(g?.id==='interview'){interviewPage(g);return}
 if(g && g.research){main.innerHTML=researchPage(g);return}
 if(g){const sources=(g.sources||[]).filter(s=>/^https?:\/\//i.test(s.url));main.innerHTML='<div class="detail"><a class="back" href="#">Collection / '+esc(g.category)+'</a>'+cover(g)+chip(g)+'<h1>'+esc(g.title)+'</h1><p>'+esc(g.description)+'</p><button class="saveguide" data-save="'+esc(g.id)+'">'+icon('save')+' '+(saved.has(g.id)?'Saved to collection':'Save guide')+'</button><section><h2>Getting started</h2>'+(g.steps||[]).map(s=>'<h3>'+esc(s.title)+'</h3><p>'+esc(s.text)+'</p>').join('')+'</section>'+(sources.length?'<section><h2>Sources &amp; resources</h2><ul>'+sources.map(s=>'<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.title)+'</a></li>').join('')+'</ul></section>':'')+'</div>';return}
 main.innerHTML=(savedPage()?'':'<section class="manual-poster"><div class="poster-type"><h1>deep dives into <em>random thoughts</em> I\'ve had</h1></div><img src="images/manual-print.jpg" alt="An indigo contour print folded over a vermilion disc on salmon paper." fetchpriority="high"></section>')+'<section class="library"><div class="section-head"><h2>'+(savedPage()?'Saved guides':'Your collection')+'</h2><span class="count"></span></div><div class="controls"><div class="tabs" aria-label="Filter by category">'+categories.map(c=>'<button data-cat="'+c+'" aria-pressed="'+(c===category)+'" class="'+(c===category?'on':'')+'">'+c+'</button>').join('')+'</div><div class="right"><label class="search">'+icon('search')+'<input type="search" aria-label="Search guides" placeholder="Search guides" value="'+esc(query)+'"></label><div class="layout">'+['grid','list'].map(x=>'<button aria-label="'+x+' view" aria-pressed="'+(layout===x)+'" class="'+(layout===x?'on':'')+'" data-layout="'+x+'">'+icon(x)+'</button>').join('')+'</div></div></div><div class="grid"></div></section>';results()}
