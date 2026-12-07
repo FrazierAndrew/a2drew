@@ -15,5 +15,5 @@ const files = fs.readdirSync(path.join(archive, "files"), { withFileTypes: true 
       type: parsed.ext.slice(1).toUpperCase() || "FILE",
       cover: fs.existsSync(path.join(archive, "covers", cover)) ? cover : null,
     };
-  }).sort((a, b) => a.title.localeCompare(b.title, "en"));
+  }).sort((a, b) => (a.rank ?? Infinity) - (b.rank ?? Infinity) || a.title.localeCompare(b.title, "en"));
 fs.writeFileSync(path.join(archive, "index.json"), JSON.stringify(files, null, 2) + "\n");
