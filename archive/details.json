@@ -2,261 +2,313 @@
   "Electronic_Music_From_Zero_Part_1.pdf": {
     "title": "Electronic Music From Zero",
     "collection": "Music",
-    "pages": 12
+    "pages": 12,
+    "rank": 12
   },
   "Jack_Dorsey_Philosophy_Imagined_Letter_iPhone.pdf": {
     "title": "The Work Is to See Clearly",
     "collection": "Essays",
-    "pages": 23
+    "pages": 23,
+    "rank": 28
   },
   "Piano_Without_a_Piano_Gym_Reading.pdf": {
     "title": "Piano Without a Piano",
     "collection": "Music",
-    "pages": 12
+    "pages": 12,
+    "rank": 15
   },
   "The_Human_Skills_That_Compound_iPhone.pdf": {
     "title": "The Human Skills That Compound",
     "collection": "Field guides",
-    "pages": 8
+    "pages": 8,
+    "rank": 17
   },
   "The_Life_That_Does_Not_Need_an_Audience.pdf": {
     "title": "The Life That Does Not Need an Audience",
     "collection": "Essays",
-    "pages": 2
+    "pages": 2,
+    "rank": 37
   },
   "The_Principles_Worth_Keeping.pdf": {
     "title": "The Principles Worth Keeping",
     "collection": "Field guides",
-    "pages": 29
+    "pages": 29,
+    "rank": 20
   },
   "The_Return_of_Time_90_Days_Sober.pdf": {
     "title": "The Return of Time",
     "collection": "Essays",
-    "pages": 13
+    "pages": 13,
+    "rank": 42
   },
   "Understanding_Emotion_in_Conversation.pdf": {
     "title": "The Emotional Signal",
     "collection": "Field guides",
-    "pages": 8
+    "pages": 8,
+    "rank": 30
   },
   "coffee_doc_what_you_optimize.pdf": {
     "title": "What You Optimize Becomes You",
     "collection": "Essays",
-    "pages": 10
+    "pages": 10,
+    "rank": 9
   },
   "habits_of_successful_people.pdf": {
     "title": "The Habits That Separate Highly Successful People From Everyone Else",
     "collection": "Field guides",
-    "pages": 6
+    "pages": 6,
+    "rank": 2
   },
   "the_life_between_milestones.pdf": {
     "title": "The Life Between Milestones",
     "collection": "Essays",
-    "pages": 6
+    "pages": 6,
+    "rank": 38
   },
   "Music_system_teardown.pdf": {
     "title": "Music system teardown",
     "collection": "Projects",
-    "pages": 4
+    "pages": 4,
+    "rank": 47
   },
   "Seven_Mornings_of_Open_Time.pdf": {
     "title": "Seven Mornings of Open Time",
     "collection": "Essays",
-    "pages": 9
+    "pages": 9,
+    "rank": 41
   },
   "Taste_Engine_a_music_engine_tuned_to_one_listener.pdf": {
     "title": "Taste Engine: a music engine tuned to one listener",
     "collection": "Projects",
-    "pages": 14
+    "pages": 14,
+    "rank": 23
   },
   "Show_data_layer_design_doc.pdf": {
     "title": "Show data layer: design doc",
     "collection": "Projects",
-    "pages": 16
+    "pages": 16,
+    "rank": 45
   },
   "Seven_More_Mornings_of_Better_Judgment.pdf": {
     "title": "Seven More Mornings of Better Judgment",
     "collection": "Essays",
-    "pages": 20
+    "pages": 20,
+    "rank": 40
   },
   "Piano_Intro_for_Producers_Chords_Progressions_Melodies.pdf": {
     "title": "Piano Intro for Producers: Chords, Progressions, Melodies",
     "collection": "Music",
-    "pages": 15
+    "pages": 15,
+    "rank": 34
   },
   "C_Major_on_Piano_The_Minimum.pdf": {
     "title": "C Major on Piano: The Minimum",
     "collection": "Music",
-    "pages": 4
+    "pages": 4,
+    "rank": 35
   },
   "Undertow_what_youll_like_and_wont.pdf": {
     "title": "Undertow: what you'll like and won't",
     "collection": "Projects",
-    "pages": 3
+    "pages": 3,
+    "rank": 51
   },
   "beatframe_20_second_audio_visuals_built_to_go_viral_on_X.pdf": {
     "title": "beatframe: 20-second audio visuals built to go viral on X",
     "collection": "Projects",
-    "pages": 7
+    "pages": 7,
+    "rank": 24
   },
   "What_People_Refuse_to_Learn_and_Practice.pdf": {
     "title": "What People Refuse to Learn and Practice",
     "collection": "Field guides",
-    "pages": 7
+    "pages": 7,
+    "rank": 7
   },
   "Lanterns_Bittersweet_everything_you_can_change.pdf": {
     "title": "Lanterns (Bittersweet): everything you can change",
     "collection": "Projects",
-    "pages": 9
+    "pages": 9,
+    "rank": 48
   },
   "Andrews_Ideas_Log.pdf": {
     "title": "Andrew's Ideas Log",
     "collection": "Essays",
-    "pages": 2
+    "pages": 2,
+    "rank": 44
   },
   "Aurora_what_youll_like_and_wont.pdf": {
     "title": "Aurora: what you'll like and won't",
     "collection": "Projects",
-    "pages": 3
+    "pages": 3,
+    "rank": 49
   },
   "How_lights_and_visuals_sync_to_music_at_live_shows.pdf": {
     "title": "How lights and visuals sync to music at live shows",
     "collection": "Music",
-    "pages": 10
+    "pages": 10,
+    "rank": 5
   },
   "Everything_Worth_Keeping_The_Best_of_18_Docs.pdf": {
     "title": "Everything Worth Keeping: The Best of 18 Docs",
     "collection": "Field guides",
-    "pages": 23
+    "pages": 23,
+    "rank": 19
   },
   "Leveling_Up_in_Conversation_What_Admired_Leaders_Do_and_How_to_Practice_It.pdf": {
     "title": "Leveling Up in Conversation: What Admired Leaders Do and How to Practice It",
     "collection": "Field guides",
-    "pages": 6
+    "pages": 6,
+    "rank": 22
   },
   "Why_Music_Hits_Ten_Things_Your_Brain_Does_With_Sound.pdf": {
     "title": "Why Music Hits: Ten Things Your Brain Does With Sound",
     "collection": "Music",
-    "pages": 12
+    "pages": 12,
+    "rank": 1
   },
   "Human_Emotion_and_Interaction_A_Field_Manual.pdf": {
     "title": "Human Emotion and Interaction: A Field Manual",
     "collection": "Field guides",
-    "pages": 34
+    "pages": 34,
+    "rank": 31
   },
   "Music_Theory_for_Producers_Part_2_Chord_Progressions_from_Zero.pdf": {
     "title": "Music Theory for Producers, Part 2: Chord Progressions from Zero",
     "collection": "Music",
-    "pages": 22
+    "pages": 22,
+    "rank": 14
   },
   "Human_Emotion_and_Interaction_A_Working_Course.pdf": {
     "title": "Human Emotion and Interaction: A Working Course",
     "collection": "Field guides",
-    "pages": 2
+    "pages": 2,
+    "rank": 33
   },
   "Piano_Between_Sets_Practice_Without_a_Keyboard.pdf": {
     "title": "Piano Between Sets: Practice Without a Keyboard",
     "collection": "Music",
-    "pages": 6
+    "pages": 6,
+    "rank": 36
   },
   "Andrew_A_Guide_for_the_Next_Chapter.pdf": {
     "title": "Andrew: A Guide for the Next Chapter",
     "collection": "Essays",
-    "pages": 5
+    "pages": 5,
+    "rank": 52
   },
   "Music_foundations_for_our_project.pdf": {
     "title": "Music foundations for our project",
     "collection": "Projects",
-    "pages": 18
+    "pages": 18,
+    "rank": 46
   },
   "Claude_Code_Cheat_Sheet_Memory_Config_Power_Features.pdf": {
     "title": "Claude Code Cheat Sheet: Memory, Config & Power Features",
     "collection": "Projects",
-    "pages": 6
+    "pages": 6,
+    "rank": 6
   },
   "How_to_Get_Good_at_Listening_What_the_Research_Says.pdf": {
     "title": "How to Get Good at Listening: What the Research Says",
     "collection": "Field guides",
-    "pages": 6
+    "pages": 6,
+    "rank": 16
   },
   "Subtle_Signals_That_Cost_You_in_Conversation_and_What_to_Do_Instead.pdf": {
     "title": "Subtle Signals That Cost You in Conversation, and What to Do Instead",
     "collection": "Field guides",
-    "pages": 3
+    "pages": 3,
+    "rank": 10
   },
   "Philosophy_to_Carry_Through_Life.pdf": {
     "title": "Philosophy to Carry Through Life",
     "collection": "Essays",
-    "pages": 8
+    "pages": 8,
+    "rank": 21
   },
   "Human_Interaction_The_Advanced_Field_Manual.pdf": {
     "title": "Human Interaction: The Advanced Field Manual",
     "collection": "Field guides",
-    "pages": 18
+    "pages": 18,
+    "rank": 32
   },
   "Seven_Mornings_of_Better_Judgment.pdf": {
     "title": "Seven Mornings of Better Judgment",
     "collection": "Essays",
-    "pages": 9
+    "pages": 9,
+    "rank": 39
   },
   "Strategy_With_People_Seven_Games_You_Are_Already_Playing.pdf": {
     "title": "Strategy With People: Seven Games You Are Already Playing",
     "collection": "Field guides",
-    "pages": 15
+    "pages": 15,
+    "rank": 3
   },
   "Glass_Tide_what_youll_like_and_wont.pdf": {
     "title": "Glass Tide: what you'll like and won't",
     "collection": "Projects",
-    "pages": 3
+    "pages": 3,
+    "rank": 50
   },
   "Building_your_music_tool_with_Claude.pdf": {
     "title": "Building your music tool with Claude",
     "collection": "Projects",
-    "pages": 7
+    "pages": 7,
+    "rank": 26
   },
   "Music_Theory_for_Producers_Part_1_Time_and_Pitch.pdf": {
     "title": "Music Theory for Producers, Part 1: Time and Pitch",
     "collection": "Music",
-    "pages": 23
+    "pages": 23,
+    "rank": 13
   },
   "Where_the_Leverage_Is.pdf": {
     "title": "Where the Leverage Is",
     "collection": "Essays",
-    "pages": 8
+    "pages": 8,
+    "rank": 8
   },
   "Human_Interaction_The_Takeaways.pdf": {
     "title": "Human Interaction: The Takeaways",
     "collection": "Field guides",
-    "pages": 2
+    "pages": 2,
+    "rank": 29
   },
   "Prompting_for_beautiful_music.pdf": {
     "title": "Prompting for beautiful music",
     "collection": "Projects",
-    "pages": 6
+    "pages": 6,
+    "rank": 27
   },
   "How_Learning_Works_What_the_Evidence_Says.pdf": {
     "title": "How Learning Works: What the Evidence Says",
     "collection": "Field guides",
-    "pages": 7
+    "pages": 7,
+    "rank": 4
   },
   "Practices_That_Upgrade_a_Life.pdf": {
     "title": "Practices That Upgrade a Life",
     "collection": "Field guides",
-    "pages": 10
+    "pages": 10,
+    "rank": 18
   },
   "Getting_Better_With_People_A_12_Week_Plan_Built_on_Process_Group.pdf": {
     "title": "Getting Better With People: A 12-Week Plan Built on Process Group",
     "collection": "Field guides",
-    "pages": 6
+    "pages": 6,
+    "rank": 43
   },
   "Noctilucent_From_Sound_to_Screen.pdf": {
     "title": "Noctilucent — From sound to screen",
     "collection": "Projects",
-    "pages": 6
+    "pages": 6,
+    "rank": 25
   },
   "Breaking_Into_Supply_Chain_From_Zero.pdf": {
     "title": "Breaking Into Supply Chain From Zero",
     "collection": "Field guides",
-    "pages": 13
+    "pages": 13,
+    "rank": 11
   }
 }

@@ -1,105 +1,37 @@
 [
   {
-    "name": "Andrew_A_Guide_for_the_Next_Chapter.pdf",
-    "title": "Andrew: A Guide for the Next Chapter",
-    "collection": "Essays",
-    "pages": 5,
-    "type": "PDF",
-    "cover": "Andrew_A_Guide_for_the_Next_Chapter.jpg"
-  },
-  {
-    "name": "Andrews_Ideas_Log.pdf",
-    "title": "Andrew's Ideas Log",
-    "collection": "Essays",
-    "pages": 2,
-    "type": "PDF",
-    "cover": "Andrews_Ideas_Log.jpg"
-  },
-  {
-    "name": "Aurora_what_youll_like_and_wont.pdf",
-    "title": "Aurora: what you'll like and won't",
-    "collection": "Projects",
-    "pages": 3,
-    "type": "PDF",
-    "cover": "Aurora_what_youll_like_and_wont.jpg"
-  },
-  {
-    "name": "beatframe_20_second_audio_visuals_built_to_go_viral_on_X.pdf",
-    "title": "beatframe: 20-second audio visuals built to go viral on X",
-    "collection": "Projects",
-    "pages": 7,
-    "type": "PDF",
-    "cover": "beatframe_20_second_audio_visuals_built_to_go_viral_on_X.jpg"
-  },
-  {
-    "name": "Breaking_Into_Supply_Chain_From_Zero.pdf",
-    "title": "Breaking Into Supply Chain From Zero",
-    "collection": "Field guides",
-    "pages": 13,
-    "type": "PDF",
-    "cover": "Breaking_Into_Supply_Chain_From_Zero.jpg"
-  },
-  {
-    "name": "Building_your_music_tool_with_Claude.pdf",
-    "title": "Building your music tool with Claude",
-    "collection": "Projects",
-    "pages": 7,
-    "type": "PDF",
-    "cover": "Building_your_music_tool_with_Claude.jpg"
-  },
-  {
-    "name": "C_Major_on_Piano_The_Minimum.pdf",
-    "title": "C Major on Piano: The Minimum",
-    "collection": "Music",
-    "pages": 4,
-    "type": "PDF",
-    "cover": "C_Major_on_Piano_The_Minimum.jpg"
-  },
-  {
-    "name": "Claude_Code_Cheat_Sheet_Memory_Config_Power_Features.pdf",
-    "title": "Claude Code Cheat Sheet: Memory, Config & Power Features",
-    "collection": "Projects",
-    "pages": 6,
-    "type": "PDF",
-    "cover": "Claude_Code_Cheat_Sheet_Memory_Config_Power_Features.jpg"
-  },
-  {
-    "name": "Electronic_Music_From_Zero_Part_1.pdf",
-    "title": "Electronic Music From Zero",
+    "name": "Why_Music_Hits_Ten_Things_Your_Brain_Does_With_Sound.pdf",
+    "title": "Why Music Hits: Ten Things Your Brain Does With Sound",
     "collection": "Music",
     "pages": 12,
+    "rank": 1,
     "type": "PDF",
-    "cover": "Electronic_Music_From_Zero_Part_1.jpg"
+    "cover": "Why_Music_Hits_Ten_Things_Your_Brain_Does_With_Sound.jpg"
   },
   {
-    "name": "Everything_Worth_Keeping_The_Best_of_18_Docs.pdf",
-    "title": "Everything Worth Keeping: The Best of 18 Docs",
-    "collection": "Field guides",
-    "pages": 23,
-    "type": "PDF",
-    "cover": "Everything_Worth_Keeping_The_Best_of_18_Docs.jpg"
-  },
-  {
-    "name": "Getting_Better_With_People_A_12_Week_Plan_Built_on_Process_Group.pdf",
-    "title": "Getting Better With People: A 12-Week Plan Built on Process Group",
+    "name": "habits_of_successful_people.pdf",
+    "title": "The Habits That Separate Highly Successful People From Everyone Else",
     "collection": "Field guides",
     "pages": 6,
+    "rank": 2,
     "type": "PDF",
-    "cover": "Getting_Better_With_People_A_12_Week_Plan_Built_on_Process_Group.jpg"
+    "cover": "habits_of_successful_people.jpg"
   },
   {
-    "name": "Glass_Tide_what_youll_like_and_wont.pdf",
-    "title": "Glass Tide: what you'll like and won't",
-    "collection": "Projects",
-    "pages": 3,
+    "name": "Strategy_With_People_Seven_Games_You_Are_Already_Playing.pdf",
+    "title": "Strategy With People: Seven Games You Are Already Playing",
+    "collection": "Field guides",
+    "pages": 15,
+    "rank": 3,
     "type": "PDF",
-    "cover": "Glass_Tide_what_youll_like_and_wont.jpg"
+    "cover": "Strategy_With_People_Seven_Games_You_Are_Already_Playing.jpg"
   },
   {
     "name": "How_Learning_Works_What_the_Evidence_Says.pdf",
     "title": "How Learning Works: What the Evidence Says",
     "collection": "Field guides",
     "pages": 7,
+    "rank": 4,
     "type": "PDF",
     "cover": "How_Learning_Works_What_the_Evidence_Says.jpg"
   },
@@ -108,86 +40,79 @@
     "title": "How lights and visuals sync to music at live shows",
     "collection": "Music",
     "pages": 10,
+    "rank": 5,
     "type": "PDF",
     "cover": "How_lights_and_visuals_sync_to_music_at_live_shows.jpg"
   },
   {
-    "name": "How_to_Get_Good_at_Listening_What_the_Research_Says.pdf",
-    "title": "How to Get Good at Listening: What the Research Says",
-    "collection": "Field guides",
+    "name": "Claude_Code_Cheat_Sheet_Memory_Config_Power_Features.pdf",
+    "title": "Claude Code Cheat Sheet: Memory, Config & Power Features",
+    "collection": "Projects",
     "pages": 6,
+    "rank": 6,
     "type": "PDF",
-    "cover": "How_to_Get_Good_at_Listening_What_the_Research_Says.jpg"
+    "cover": "Claude_Code_Cheat_Sheet_Memory_Config_Power_Features.jpg"
   },
   {
-    "name": "Human_Emotion_and_Interaction_A_Field_Manual.pdf",
-    "title": "Human Emotion and Interaction: A Field Manual",
+    "name": "What_People_Refuse_to_Learn_and_Practice.pdf",
+    "title": "What People Refuse to Learn and Practice",
     "collection": "Field guides",
-    "pages": 34,
+    "pages": 7,
+    "rank": 7,
     "type": "PDF",
-    "cover": "Human_Emotion_and_Interaction_A_Field_Manual.jpg"
+    "cover": "What_People_Refuse_to_Learn_and_Practice.jpg"
   },
   {
-    "name": "Human_Emotion_and_Interaction_A_Working_Course.pdf",
-    "title": "Human Emotion and Interaction: A Working Course",
+    "name": "Where_the_Leverage_Is.pdf",
+    "title": "Where the Leverage Is",
+    "collection": "Essays",
+    "pages": 8,
+    "rank": 8,
+    "type": "PDF",
+    "cover": "Where_the_Leverage_Is.jpg"
+  },
+  {
+    "name": "coffee_doc_what_you_optimize.pdf",
+    "title": "What You Optimize Becomes You",
+    "collection": "Essays",
+    "pages": 10,
+    "rank": 9,
+    "type": "PDF",
+    "cover": "coffee_doc_what_you_optimize.jpg"
+  },
+  {
+    "name": "Subtle_Signals_That_Cost_You_in_Conversation_and_What_to_Do_Instead.pdf",
+    "title": "Subtle Signals That Cost You in Conversation, and What to Do Instead",
     "collection": "Field guides",
-    "pages": 2,
+    "pages": 3,
+    "rank": 10,
     "type": "PDF",
-    "cover": "Human_Emotion_and_Interaction_A_Working_Course.jpg"
+    "cover": "Subtle_Signals_That_Cost_You_in_Conversation_and_What_to_Do_Instead.jpg"
   },
   {
-    "name": "Human_Interaction_The_Advanced_Field_Manual.pdf",
-    "title": "Human Interaction: The Advanced Field Manual",
+    "name": "Breaking_Into_Supply_Chain_From_Zero.pdf",
+    "title": "Breaking Into Supply Chain From Zero",
     "collection": "Field guides",
-    "pages": 18,
+    "pages": 13,
+    "rank": 11,
     "type": "PDF",
-    "cover": "Human_Interaction_The_Advanced_Field_Manual.jpg"
+    "cover": "Breaking_Into_Supply_Chain_From_Zero.jpg"
   },
   {
-    "name": "Human_Interaction_The_Takeaways.pdf",
-    "title": "Human Interaction: The Takeaways",
-    "collection": "Field guides",
-    "pages": 2,
+    "name": "Electronic_Music_From_Zero_Part_1.pdf",
+    "title": "Electronic Music From Zero",
+    "collection": "Music",
+    "pages": 12,
+    "rank": 12,
     "type": "PDF",
-    "cover": "Human_Interaction_The_Takeaways.jpg"
-  },
-  {
-    "name": "Lanterns_Bittersweet_everything_you_can_change.pdf",
-    "title": "Lanterns (Bittersweet): everything you can change",
-    "collection": "Projects",
-    "pages": 9,
-    "type": "PDF",
-    "cover": "Lanterns_Bittersweet_everything_you_can_change.jpg"
-  },
-  {
-    "name": "Leveling_Up_in_Conversation_What_Admired_Leaders_Do_and_How_to_Practice_It.pdf",
-    "title": "Leveling Up in Conversation: What Admired Leaders Do and How to Practice It",
-    "collection": "Field guides",
-    "pages": 6,
-    "type": "PDF",
-    "cover": "Leveling_Up_in_Conversation_What_Admired_Leaders_Do_and_How_to_Practice_It.jpg"
-  },
-  {
-    "name": "Music_foundations_for_our_project.pdf",
-    "title": "Music foundations for our project",
-    "collection": "Projects",
-    "pages": 18,
-    "type": "PDF",
-    "cover": "Music_foundations_for_our_project.jpg"
-  },
-  {
-    "name": "Music_system_teardown.pdf",
-    "title": "Music system teardown",
-    "collection": "Projects",
-    "pages": 4,
-    "type": "PDF",
-    "cover": "Music_system_teardown.jpg"
+    "cover": "Electronic_Music_From_Zero_Part_1.jpg"
   },
   {
     "name": "Music_Theory_for_Producers_Part_1_Time_and_Pitch.pdf",
     "title": "Music Theory for Producers, Part 1: Time and Pitch",
     "collection": "Music",
     "pages": 23,
+    "rank": 13,
     "type": "PDF",
     "cover": "Music_Theory_for_Producers_Part_1_Time_and_Pitch.jpg"
   },
@@ -196,223 +121,350 @@
     "title": "Music Theory for Producers, Part 2: Chord Progressions from Zero",
     "collection": "Music",
     "pages": 22,
+    "rank": 14,
     "type": "PDF",
     "cover": "Music_Theory_for_Producers_Part_2_Chord_Progressions_from_Zero.jpg"
-  },
-  {
-    "name": "Noctilucent_From_Sound_to_Screen.pdf",
-    "title": "Noctilucent — From sound to screen",
-    "collection": "Projects",
-    "pages": 6,
-    "type": "PDF",
-    "cover": "Noctilucent_From_Sound_to_Screen.jpg"
-  },
-  {
-    "name": "Philosophy_to_Carry_Through_Life.pdf",
-    "title": "Philosophy to Carry Through Life",
-    "collection": "Essays",
-    "pages": 8,
-    "type": "PDF",
-    "cover": "Philosophy_to_Carry_Through_Life.jpg"
-  },
-  {
-    "name": "Piano_Between_Sets_Practice_Without_a_Keyboard.pdf",
-    "title": "Piano Between Sets: Practice Without a Keyboard",
-    "collection": "Music",
-    "pages": 6,
-    "type": "PDF",
-    "cover": "Piano_Between_Sets_Practice_Without_a_Keyboard.jpg"
-  },
-  {
-    "name": "Piano_Intro_for_Producers_Chords_Progressions_Melodies.pdf",
-    "title": "Piano Intro for Producers: Chords, Progressions, Melodies",
-    "collection": "Music",
-    "pages": 15,
-    "type": "PDF",
-    "cover": "Piano_Intro_for_Producers_Chords_Progressions_Melodies.jpg"
   },
   {
     "name": "Piano_Without_a_Piano_Gym_Reading.pdf",
     "title": "Piano Without a Piano",
     "collection": "Music",
     "pages": 12,
+    "rank": 15,
     "type": "PDF",
     "cover": "Piano_Without_a_Piano_Gym_Reading.jpg"
   },
   {
-    "name": "Practices_That_Upgrade_a_Life.pdf",
-    "title": "Practices That Upgrade a Life",
-    "collection": "Field guides",
-    "pages": 10,
-    "type": "PDF",
-    "cover": "Practices_That_Upgrade_a_Life.jpg"
-  },
-  {
-    "name": "Prompting_for_beautiful_music.pdf",
-    "title": "Prompting for beautiful music",
-    "collection": "Projects",
-    "pages": 6,
-    "type": "PDF",
-    "cover": "Prompting_for_beautiful_music.jpg"
-  },
-  {
-    "name": "Seven_More_Mornings_of_Better_Judgment.pdf",
-    "title": "Seven More Mornings of Better Judgment",
-    "collection": "Essays",
-    "pages": 20,
-    "type": "PDF",
-    "cover": "Seven_More_Mornings_of_Better_Judgment.jpg"
-  },
-  {
-    "name": "Seven_Mornings_of_Better_Judgment.pdf",
-    "title": "Seven Mornings of Better Judgment",
-    "collection": "Essays",
-    "pages": 9,
-    "type": "PDF",
-    "cover": "Seven_Mornings_of_Better_Judgment.jpg"
-  },
-  {
-    "name": "Seven_Mornings_of_Open_Time.pdf",
-    "title": "Seven Mornings of Open Time",
-    "collection": "Essays",
-    "pages": 9,
-    "type": "PDF",
-    "cover": "Seven_Mornings_of_Open_Time.jpg"
-  },
-  {
-    "name": "Show_data_layer_design_doc.pdf",
-    "title": "Show data layer: design doc",
-    "collection": "Projects",
-    "pages": 16,
-    "type": "PDF",
-    "cover": "Show_data_layer_design_doc.jpg"
-  },
-  {
-    "name": "Strategy_With_People_Seven_Games_You_Are_Already_Playing.pdf",
-    "title": "Strategy With People: Seven Games You Are Already Playing",
-    "collection": "Field guides",
-    "pages": 15,
-    "type": "PDF",
-    "cover": "Strategy_With_People_Seven_Games_You_Are_Already_Playing.jpg"
-  },
-  {
-    "name": "Subtle_Signals_That_Cost_You_in_Conversation_and_What_to_Do_Instead.pdf",
-    "title": "Subtle Signals That Cost You in Conversation, and What to Do Instead",
-    "collection": "Field guides",
-    "pages": 3,
-    "type": "PDF",
-    "cover": "Subtle_Signals_That_Cost_You_in_Conversation_and_What_to_Do_Instead.jpg"
-  },
-  {
-    "name": "Taste_Engine_a_music_engine_tuned_to_one_listener.pdf",
-    "title": "Taste Engine: a music engine tuned to one listener",
-    "collection": "Projects",
-    "pages": 14,
-    "type": "PDF",
-    "cover": "Taste_Engine_a_music_engine_tuned_to_one_listener.jpg"
-  },
-  {
-    "name": "Understanding_Emotion_in_Conversation.pdf",
-    "title": "The Emotional Signal",
-    "collection": "Field guides",
-    "pages": 8,
-    "type": "PDF",
-    "cover": "Understanding_Emotion_in_Conversation.jpg"
-  },
-  {
-    "name": "habits_of_successful_people.pdf",
-    "title": "The Habits That Separate Highly Successful People From Everyone Else",
+    "name": "How_to_Get_Good_at_Listening_What_the_Research_Says.pdf",
+    "title": "How to Get Good at Listening: What the Research Says",
     "collection": "Field guides",
     "pages": 6,
+    "rank": 16,
     "type": "PDF",
-    "cover": "habits_of_successful_people.jpg"
+    "cover": "How_to_Get_Good_at_Listening_What_the_Research_Says.jpg"
   },
   {
     "name": "The_Human_Skills_That_Compound_iPhone.pdf",
     "title": "The Human Skills That Compound",
     "collection": "Field guides",
     "pages": 8,
+    "rank": 17,
     "type": "PDF",
     "cover": "The_Human_Skills_That_Compound_iPhone.jpg"
   },
   {
-    "name": "the_life_between_milestones.pdf",
-    "title": "The Life Between Milestones",
-    "collection": "Essays",
-    "pages": 6,
+    "name": "Practices_That_Upgrade_a_Life.pdf",
+    "title": "Practices That Upgrade a Life",
+    "collection": "Field guides",
+    "pages": 10,
+    "rank": 18,
     "type": "PDF",
-    "cover": "the_life_between_milestones.jpg"
+    "cover": "Practices_That_Upgrade_a_Life.jpg"
   },
   {
-    "name": "The_Life_That_Does_Not_Need_an_Audience.pdf",
-    "title": "The Life That Does Not Need an Audience",
-    "collection": "Essays",
-    "pages": 2,
+    "name": "Everything_Worth_Keeping_The_Best_of_18_Docs.pdf",
+    "title": "Everything Worth Keeping: The Best of 18 Docs",
+    "collection": "Field guides",
+    "pages": 23,
+    "rank": 19,
     "type": "PDF",
-    "cover": "The_Life_That_Does_Not_Need_an_Audience.jpg"
+    "cover": "Everything_Worth_Keeping_The_Best_of_18_Docs.jpg"
   },
   {
     "name": "The_Principles_Worth_Keeping.pdf",
     "title": "The Principles Worth Keeping",
     "collection": "Field guides",
     "pages": 29,
+    "rank": 20,
     "type": "PDF",
     "cover": "The_Principles_Worth_Keeping.jpg"
   },
   {
-    "name": "The_Return_of_Time_90_Days_Sober.pdf",
-    "title": "The Return of Time",
+    "name": "Philosophy_to_Carry_Through_Life.pdf",
+    "title": "Philosophy to Carry Through Life",
     "collection": "Essays",
-    "pages": 13,
+    "pages": 8,
+    "rank": 21,
     "type": "PDF",
-    "cover": "The_Return_of_Time_90_Days_Sober.jpg"
+    "cover": "Philosophy_to_Carry_Through_Life.jpg"
+  },
+  {
+    "name": "Leveling_Up_in_Conversation_What_Admired_Leaders_Do_and_How_to_Practice_It.pdf",
+    "title": "Leveling Up in Conversation: What Admired Leaders Do and How to Practice It",
+    "collection": "Field guides",
+    "pages": 6,
+    "rank": 22,
+    "type": "PDF",
+    "cover": "Leveling_Up_in_Conversation_What_Admired_Leaders_Do_and_How_to_Practice_It.jpg"
+  },
+  {
+    "name": "Taste_Engine_a_music_engine_tuned_to_one_listener.pdf",
+    "title": "Taste Engine: a music engine tuned to one listener",
+    "collection": "Projects",
+    "pages": 14,
+    "rank": 23,
+    "type": "PDF",
+    "cover": "Taste_Engine_a_music_engine_tuned_to_one_listener.jpg"
+  },
+  {
+    "name": "beatframe_20_second_audio_visuals_built_to_go_viral_on_X.pdf",
+    "title": "beatframe: 20-second audio visuals built to go viral on X",
+    "collection": "Projects",
+    "pages": 7,
+    "rank": 24,
+    "type": "PDF",
+    "cover": "beatframe_20_second_audio_visuals_built_to_go_viral_on_X.jpg"
+  },
+  {
+    "name": "Noctilucent_From_Sound_to_Screen.pdf",
+    "title": "Noctilucent — From sound to screen",
+    "collection": "Projects",
+    "pages": 6,
+    "rank": 25,
+    "type": "PDF",
+    "cover": "Noctilucent_From_Sound_to_Screen.jpg"
+  },
+  {
+    "name": "Building_your_music_tool_with_Claude.pdf",
+    "title": "Building your music tool with Claude",
+    "collection": "Projects",
+    "pages": 7,
+    "rank": 26,
+    "type": "PDF",
+    "cover": "Building_your_music_tool_with_Claude.jpg"
+  },
+  {
+    "name": "Prompting_for_beautiful_music.pdf",
+    "title": "Prompting for beautiful music",
+    "collection": "Projects",
+    "pages": 6,
+    "rank": 27,
+    "type": "PDF",
+    "cover": "Prompting_for_beautiful_music.jpg"
   },
   {
     "name": "Jack_Dorsey_Philosophy_Imagined_Letter_iPhone.pdf",
     "title": "The Work Is to See Clearly",
     "collection": "Essays",
     "pages": 23,
+    "rank": 28,
     "type": "PDF",
     "cover": "Jack_Dorsey_Philosophy_Imagined_Letter_iPhone.jpg"
+  },
+  {
+    "name": "Human_Interaction_The_Takeaways.pdf",
+    "title": "Human Interaction: The Takeaways",
+    "collection": "Field guides",
+    "pages": 2,
+    "rank": 29,
+    "type": "PDF",
+    "cover": "Human_Interaction_The_Takeaways.jpg"
+  },
+  {
+    "name": "Understanding_Emotion_in_Conversation.pdf",
+    "title": "The Emotional Signal",
+    "collection": "Field guides",
+    "pages": 8,
+    "rank": 30,
+    "type": "PDF",
+    "cover": "Understanding_Emotion_in_Conversation.jpg"
+  },
+  {
+    "name": "Human_Emotion_and_Interaction_A_Field_Manual.pdf",
+    "title": "Human Emotion and Interaction: A Field Manual",
+    "collection": "Field guides",
+    "pages": 34,
+    "rank": 31,
+    "type": "PDF",
+    "cover": "Human_Emotion_and_Interaction_A_Field_Manual.jpg"
+  },
+  {
+    "name": "Human_Interaction_The_Advanced_Field_Manual.pdf",
+    "title": "Human Interaction: The Advanced Field Manual",
+    "collection": "Field guides",
+    "pages": 18,
+    "rank": 32,
+    "type": "PDF",
+    "cover": "Human_Interaction_The_Advanced_Field_Manual.jpg"
+  },
+  {
+    "name": "Human_Emotion_and_Interaction_A_Working_Course.pdf",
+    "title": "Human Emotion and Interaction: A Working Course",
+    "collection": "Field guides",
+    "pages": 2,
+    "rank": 33,
+    "type": "PDF",
+    "cover": "Human_Emotion_and_Interaction_A_Working_Course.jpg"
+  },
+  {
+    "name": "Piano_Intro_for_Producers_Chords_Progressions_Melodies.pdf",
+    "title": "Piano Intro for Producers: Chords, Progressions, Melodies",
+    "collection": "Music",
+    "pages": 15,
+    "rank": 34,
+    "type": "PDF",
+    "cover": "Piano_Intro_for_Producers_Chords_Progressions_Melodies.jpg"
+  },
+  {
+    "name": "C_Major_on_Piano_The_Minimum.pdf",
+    "title": "C Major on Piano: The Minimum",
+    "collection": "Music",
+    "pages": 4,
+    "rank": 35,
+    "type": "PDF",
+    "cover": "C_Major_on_Piano_The_Minimum.jpg"
+  },
+  {
+    "name": "Piano_Between_Sets_Practice_Without_a_Keyboard.pdf",
+    "title": "Piano Between Sets: Practice Without a Keyboard",
+    "collection": "Music",
+    "pages": 6,
+    "rank": 36,
+    "type": "PDF",
+    "cover": "Piano_Between_Sets_Practice_Without_a_Keyboard.jpg"
+  },
+  {
+    "name": "The_Life_That_Does_Not_Need_an_Audience.pdf",
+    "title": "The Life That Does Not Need an Audience",
+    "collection": "Essays",
+    "pages": 2,
+    "rank": 37,
+    "type": "PDF",
+    "cover": "The_Life_That_Does_Not_Need_an_Audience.jpg"
+  },
+  {
+    "name": "the_life_between_milestones.pdf",
+    "title": "The Life Between Milestones",
+    "collection": "Essays",
+    "pages": 6,
+    "rank": 38,
+    "type": "PDF",
+    "cover": "the_life_between_milestones.jpg"
+  },
+  {
+    "name": "Seven_Mornings_of_Better_Judgment.pdf",
+    "title": "Seven Mornings of Better Judgment",
+    "collection": "Essays",
+    "pages": 9,
+    "rank": 39,
+    "type": "PDF",
+    "cover": "Seven_Mornings_of_Better_Judgment.jpg"
+  },
+  {
+    "name": "Seven_More_Mornings_of_Better_Judgment.pdf",
+    "title": "Seven More Mornings of Better Judgment",
+    "collection": "Essays",
+    "pages": 20,
+    "rank": 40,
+    "type": "PDF",
+    "cover": "Seven_More_Mornings_of_Better_Judgment.jpg"
+  },
+  {
+    "name": "Seven_Mornings_of_Open_Time.pdf",
+    "title": "Seven Mornings of Open Time",
+    "collection": "Essays",
+    "pages": 9,
+    "rank": 41,
+    "type": "PDF",
+    "cover": "Seven_Mornings_of_Open_Time.jpg"
+  },
+  {
+    "name": "The_Return_of_Time_90_Days_Sober.pdf",
+    "title": "The Return of Time",
+    "collection": "Essays",
+    "pages": 13,
+    "rank": 42,
+    "type": "PDF",
+    "cover": "The_Return_of_Time_90_Days_Sober.jpg"
+  },
+  {
+    "name": "Getting_Better_With_People_A_12_Week_Plan_Built_on_Process_Group.pdf",
+    "title": "Getting Better With People: A 12-Week Plan Built on Process Group",
+    "collection": "Field guides",
+    "pages": 6,
+    "rank": 43,
+    "type": "PDF",
+    "cover": "Getting_Better_With_People_A_12_Week_Plan_Built_on_Process_Group.jpg"
+  },
+  {
+    "name": "Andrews_Ideas_Log.pdf",
+    "title": "Andrew's Ideas Log",
+    "collection": "Essays",
+    "pages": 2,
+    "rank": 44,
+    "type": "PDF",
+    "cover": "Andrews_Ideas_Log.jpg"
+  },
+  {
+    "name": "Show_data_layer_design_doc.pdf",
+    "title": "Show data layer: design doc",
+    "collection": "Projects",
+    "pages": 16,
+    "rank": 45,
+    "type": "PDF",
+    "cover": "Show_data_layer_design_doc.jpg"
+  },
+  {
+    "name": "Music_foundations_for_our_project.pdf",
+    "title": "Music foundations for our project",
+    "collection": "Projects",
+    "pages": 18,
+    "rank": 46,
+    "type": "PDF",
+    "cover": "Music_foundations_for_our_project.jpg"
+  },
+  {
+    "name": "Music_system_teardown.pdf",
+    "title": "Music system teardown",
+    "collection": "Projects",
+    "pages": 4,
+    "rank": 47,
+    "type": "PDF",
+    "cover": "Music_system_teardown.jpg"
+  },
+  {
+    "name": "Lanterns_Bittersweet_everything_you_can_change.pdf",
+    "title": "Lanterns (Bittersweet): everything you can change",
+    "collection": "Projects",
+    "pages": 9,
+    "rank": 48,
+    "type": "PDF",
+    "cover": "Lanterns_Bittersweet_everything_you_can_change.jpg"
+  },
+  {
+    "name": "Aurora_what_youll_like_and_wont.pdf",
+    "title": "Aurora: what you'll like and won't",
+    "collection": "Projects",
+    "pages": 3,
+    "rank": 49,
+    "type": "PDF",
+    "cover": "Aurora_what_youll_like_and_wont.jpg"
+  },
+  {
+    "name": "Glass_Tide_what_youll_like_and_wont.pdf",
+    "title": "Glass Tide: what you'll like and won't",
+    "collection": "Projects",
+    "pages": 3,
+    "rank": 50,
+    "type": "PDF",
+    "cover": "Glass_Tide_what_youll_like_and_wont.jpg"
   },
   {
     "name": "Undertow_what_youll_like_and_wont.pdf",
     "title": "Undertow: what you'll like and won't",
     "collection": "Projects",
     "pages": 3,
+    "rank": 51,
     "type": "PDF",
     "cover": "Undertow_what_youll_like_and_wont.jpg"
   },
   {
-    "name": "What_People_Refuse_to_Learn_and_Practice.pdf",
-    "title": "What People Refuse to Learn and Practice",
-    "collection": "Field guides",
-    "pages": 7,
-    "type": "PDF",
-    "cover": "What_People_Refuse_to_Learn_and_Practice.jpg"
-  },
-  {
-    "name": "coffee_doc_what_you_optimize.pdf",
-    "title": "What You Optimize Becomes You",
+    "name": "Andrew_A_Guide_for_the_Next_Chapter.pdf",
+    "title": "Andrew: A Guide for the Next Chapter",
     "collection": "Essays",
-    "pages": 10,
+    "pages": 5,
+    "rank": 52,
     "type": "PDF",
-    "cover": "coffee_doc_what_you_optimize.jpg"
-  },
-  {
-    "name": "Where_the_Leverage_Is.pdf",
-    "title": "Where the Leverage Is",
-    "collection": "Essays",
-    "pages": 8,
-    "type": "PDF",
-    "cover": "Where_the_Leverage_Is.jpg"
-  },
-  {
-    "name": "Why_Music_Hits_Ten_Things_Your_Brain_Does_With_Sound.pdf",
-    "title": "Why Music Hits: Ten Things Your Brain Does With Sound",
-    "collection": "Music",
-    "pages": 12,
-    "type": "PDF",
-    "cover": "Why_Music_Hits_Ten_Things_Your_Brain_Does_With_Sound.jpg"
+    "cover": "Andrew_A_Guide_for_the_Next_Chapter.jpg"
   }
 ]
