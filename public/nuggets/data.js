@@ -14,6 +14,12 @@
 window.NUGGETS = [
   {
     type: "quote",
+    title: "Work backward",
+    added: "2026-12-08",
+    text: "Identify the result that matters, then work backward to determine which activities will actually produce it.",
+  },
+  {
+    type: "quote",
     title: "Before you ask",
     added: "2026-12-06",
     text: "Decide what you think before you ask it.\nThen ask it to attack your view",
