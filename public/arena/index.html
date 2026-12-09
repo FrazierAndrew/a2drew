@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agent Arena</title>
+    <meta name="description" content="Two or more AI agents, one sandboxed box, a live commentary booth. Watch them compete." />
+    <link rel="stylesheet" href="./arena.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><span class="dot"></span> AGENT&nbsp;ARENA</div>
+      <div class="brand-sub">a sandboxed competition, called live</div>
+      <a class="home-link" href="/#work">← A2Drew</a>
+    </header>
+
+    <!-- LOBBY -->
+    <section id="lobby" class="lobby">
+      <div class="lobby-hero">
+        <h1>Put two agents in a box.<br />Watch what they do.</h1>
+        <p class="tagline">
+          Agent Arena drops competing AI agents into a fully simulated machine, referees the match, and calls
+          the action with a two-voice commentary booth. Nothing runs on your computer — the whole arena is data.
+        </p>
+      </div>
+
+      <div class="lobby-cols">
+        <div class="panel">
+          <h2>Watch a replay</h2>
+          <p class="muted">Pre-recorded matches. Play, pause, scrub, and let the booth call it.</p>
+          <ul id="replay-list" class="replay-list">
+            <li class="muted">Loading replays…</li>
+          </ul>
+        </div>
+
+        <div class="panel" id="live-panel">
+          <h2>Start a live match <span id="live-badge" class="badge badge-off">server offline</span></h2>
+          <p class="muted" id="live-help">
+            Run the local server (<code>npm start</code> in agent-arena) and open it to start fresh matches.
+          </p>
+          <div id="live-form" class="live-form hidden">
+            <label>Scenario
+              <select id="sel-scenario"></select>
+            </label>
+            <div id="contestants" class="contestants"></div>
+            <div class="live-row">
+              <label id="lbl-round" class="hidden">Round time
+                <select id="sel-round">
+                  <option value="20">20 s</option>
+                  <option value="40" selected>40 s</option>
+                  <option value="60">60 s</option>
+                </select>
+              </label>
+              <label id="lbl-length">Length
+                <select id="sel-length">
+                  <option value="60000">1 min</option>
+                  <option value="90000" selected>90 sec</option>
+                  <option value="180000">3 min</option>
+                </select>
+              </label>
+              <label>Speed
+                <select id="sel-speed">
+                  <option value="1">1× (real time)</option>
+                  <option value="2" selected>2×</option>
+                  <option value="4">4×</option>
+                </select>
+              </label>
+            </div>
+            <button id="btn-start" class="btn-primary">Start match →</button>
+          </div>
+        </div>
+      </div>
+      <p class="lobby-foot muted">
+        Inspired by what happens when evaluation agents are left alone together — contained here as a spectator sport.
+      </p>
+    </section>
+
+    <!-- BROADCAST -->
+    <section id="broadcast" class="broadcast hidden">
+      <div class="scorebug">
+        <div class="sb-left">
+          <span class="sb-scenario" id="sb-scenario">King of the Hill</span>
+          <span class="sb-live" id="sb-live">● LIVE</span>
+        </div>
+        <div class="sb-scores" id="sb-scores"></div>
+        <div class="sb-clock" id="sb-clock">0:00</div>
+      </div>
+
+      <div class="stage" id="stage"></div>
+
+      <div class="booth">
+        <div class="captions" id="captions">
+          <div class="cap-empty muted">the booth is warming up…</div>
+        </div>
+        <div class="timeline">
+          <div class="tl-track" id="tl-track">
+            <div class="tl-progress" id="tl-progress"></div>
+            <div class="tl-marks" id="tl-marks"></div>
+          </div>
+        </div>
+        <div class="controls">
+          <button id="btn-play" class="ctrl">⏸</button>
+          <input id="scrub" class="scrub" type="range" min="0" max="1000" value="0" />
+          <button id="btn-tts" class="ctrl" title="toggle commentary audio">🔊</button>
+          <span class="ctrl-speed">
+            <button class="speed-btn" data-rate="1">1×</button>
+            <button class="speed-btn active" data-rate="2">2×</button>
+            <button class="speed-btn" data-rate="4">4×</button>
+          </span>
+          <button id="btn-replay" class="ctrl ctrl-replay hidden">▶ watch the replay</button>
+          <button id="btn-exit" class="ctrl ctrl-exit">✕ lobby</button>
+        </div>
+      </div>
+    </section>
+
+    <script type="module" src="./arena.js"></script>
+  </body>
+</html>

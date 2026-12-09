@@ -50,6 +50,16 @@ const projects = [
     description: "Stuff I'm trying to engrain",
     href: "/nuggets/",
   },
+  {
+    title: "Agent Arena Guide",
+    description: "Zero to full understanding of Agent Arena: how it works, what's next",
+    href: "https://claude.ai/artifact/HZH3wLE3ctbukxfHNEF6KP",
+  },
+  {
+    title: "Agent Arena",
+    description: "Two AI agents compete in a sandbox while a booth calls it live",
+    href: "/arena/",
+  },
 ];
 
 const hotkeyGroups = [
