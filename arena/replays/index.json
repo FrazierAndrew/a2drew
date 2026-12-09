@@ -1,0 +1,24 @@
+{
+  "replays": [
+    {
+      "file": "floodplain-demo.json",
+      "title": "Floodplain: Wall vs Diversion",
+      "sub": "Two towns, one storm · the second crest decides it"
+    },
+    {
+      "file": "three-way-scramble.json",
+      "title": "Three-way scramble",
+      "sub": "Ghost vs Brick vs Magpie · King of the Hill"
+    },
+    {
+      "file": "head-to-head.json",
+      "title": "Head to head",
+      "sub": "Ghost vs Brick · a tight one"
+    },
+    {
+      "file": "tricksters-day.json",
+      "title": "The trickster's day out",
+      "sub": "Magpie runs its mouth · King of the Hill"
+    }
+  ]
+}
