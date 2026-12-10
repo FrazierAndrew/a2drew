@@ -15,6 +15,11 @@ const links = [
 
 const projects = [
   {
+    title: "Heber Trail Atlas",
+    description: "Find a mountain run near Heber City",
+    href: "/trails/",
+  },
+  {
     title: "Archive",
     description: "A bunch of documents I've had agents write",
     href: "/archive/",
