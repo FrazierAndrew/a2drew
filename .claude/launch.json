@@ -6,6 +6,12 @@
       "runtimeExecutable": "npm",
       "runtimeArgs": ["start"],
       "port": 3000
+    },
+    {
+      "name": "agent-arena",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["/Users/andrew/Documents/ChatGPT/agent-arena/src/server.js"],
+      "port": 1337
     }
   ]
 }
