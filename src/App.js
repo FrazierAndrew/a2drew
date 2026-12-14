@@ -16,35 +16,14 @@ const links = [
 
 const projects = [
   {
-    title: "Archive",
-    description: "A bunch of documents I've had agents write",
-    href: "/archive/",
-  },
-  {
     title: "Manual",
     description: "Deep dives into random thoughts I've had",
     href: "/manual/",
   },
   {
-    title: "News",
-    description: "The AI and tech stories from the last 90 days worth knowing",
-    href: "/news/",
-  },
-  {
-    title: "Last 24",
-    description: "Major headlines and the posts blowing up on X in the past day",
-    href: "/last-24/",
-  },
-  {
-    title: "Visuals",
-    href: "/beatframe/",
-    description: "Turns songs into beat-synced geometric animations, very elementary",
-  },
-  {
-    title: "Stems",
-    description: "Stem separation and track analysis",
-    href: "https://github.com/FrazierAndrew/stem-lab",
-    planHref: "/example-plan.html",
+    title: "Archive",
+    description: "A bunch of documents I've had agents write",
+    href: "/archive/",
   },
   {
     title: "Nuggets",
