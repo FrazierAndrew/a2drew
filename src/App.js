@@ -16,11 +16,6 @@ const links = [
 
 const projects = [
   {
-    title: "Heber Trail Atlas",
-    description: "Find a mountain run near Heber City",
-    href: "/trails/",
-  },
-  {
     title: "Archive",
     description: "A bunch of documents I've had agents write",
     href: "/archive/",
@@ -57,14 +52,9 @@ const projects = [
     href: "/nuggets/",
   },
   {
-    title: "Agent Arena Guide",
-    description: "Zero to full understanding of Agent Arena: how it works, what's next",
-    href: "https://claude.ai/artifact/HZH3wLE3ctbukxfHNEF6KP",
-  },
-  {
-    title: "Agent Arena",
-    description: "Two AI agents compete in a sandbox while a booth calls it live",
-    href: "/arena/",
+    title: "etc",
+    description: "More projects",
+    href: "/etc/",
   },
 ];
 
