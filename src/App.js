@@ -627,7 +627,7 @@ function App({ macHacksOpen }) {
           </svg>
         </a>
         <button className="back-to-ball" type="button" onClick={() => { window.location.hash = "ball"; }}>
-          back to ball
+          bouncy ball button
         </button>
         </div>
         <header className="site-header">
