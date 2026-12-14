@@ -104,8 +104,7 @@ a.utility-button, a.utility-button:visited { color: var(--muted); text-decoratio
 .site-nav { display: flex; align-items: center; flex-wrap: wrap; gap: 22px; margin-top: 30px; }
 .site-nav > a { font-size: 12px; font-weight: 500; text-decoration: none; }
 .site-nav > a:first-child { color: var(--accent); }
-.login-shell { margin-left: auto; }
-.login-trigger, .theme-switch, .login-form button {
+.theme-switch {
   appearance: none;
   border: 0;
   padding: 4px 0;
@@ -113,9 +112,7 @@ a.utility-button, a.utility-button:visited { color: var(--muted); text-decoratio
   color: var(--muted);
   font-size: 11px;
 }
-.login-form { display: flex; gap: 8px; }
-.login-form input { width: 128px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); color: var(--ink); padding: 5px 8px; font-size: 12px; }
-.theme-switch { display: flex; align-items: center; gap: 7px; }
+.theme-switch { display: flex; align-items: center; gap: 7px; margin-left: auto; }
 .theme-switch-track { width: 24px; height: 14px; border: 1px solid var(--line); border-radius: 20px; padding: 2px; background: var(--soft); }
 .theme-switch-thumb { display: block; width: 8px; height: 8px; border-radius: 50%; background: var(--muted); }
 .theme-switch[aria-pressed="true"] .theme-switch-thumb { transform: translateX(10px); }
@@ -265,7 +262,6 @@ a.utility-button, a.utility-button:visited { color: var(--muted); text-decoratio
   .site-utilities .np { width: 100%; }
   .utility-buttons { justify-content: flex-end; }
   .site-nav { margin-top: 24px; gap: 19px; row-gap: 16px; }
-  .login-shell { margin-left: 0; }
   .theme-switch { margin-left: auto; }
   .header-rule { margin: 24px 0 30px; }
   .body-columns { grid-template-columns: 1fr; gap: 38px; }

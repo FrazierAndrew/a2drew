@@ -7,6 +7,7 @@ const links = [
   { label: "Resume", href: "/Andrew_Resume.pdf", variant: "primary" },
   { label: "GitHub", href: "https://github.com/FrazierAndrew" },
   { label: "SoundCloud", href: "https://on.soundcloud.com/8ogtu7DAaGv4znin7H" },
+  { label: "Spotify", href: "https://open.spotify.com/user/jyx13p87vxwwgqnmwn5fzmrd7?si=bb63fb711c404a8a" },
   {
     label: "LinkedIn",
     href: "https://www.linkedin.com/in/andrew-frazier-0219a716a/",
@@ -497,14 +498,8 @@ function App({ macHacksOpen }) {
     if (typeof window === "undefined") return "light";
     return window.localStorage.getItem("site-theme") || "light";
   });
-  const [isLoginOpen, setIsLoginOpen] = useState(false);
   const [bucketOpen, setBucketOpen] = useState(false);
   const [privacyOpen, setPrivacyOpen] = useState(false);
-  const [username, setUsername] = useState(() => {
-    if (typeof window === "undefined") return "";
-    return window.localStorage.getItem("site-username") || "";
-  });
-  const [usernameInput, setUsernameInput] = useState("");
   const [health, setHealth] = useState({
     status: "checking",
     loadTime: "--",
@@ -565,19 +560,6 @@ function App({ macHacksOpen }) {
 
   const isDark = theme === "dark";
   const toggleTheme = () => setTheme(isDark ? "light" : "dark");
-  const openLogin = () => {
-    setUsernameInput(username);
-    setIsLoginOpen(true);
-  };
-  const logUsername = (event) => {
-    event.preventDefault();
-    const nextUsername = usernameInput.trim();
-    if (!nextUsername) return;
-
-    setUsername(nextUsername);
-    setIsLoginOpen(false);
-    window.localStorage.setItem("site-username", nextUsername);
-  };
 
   if (macHacksOpen) return <MacHacksView />;
 
@@ -667,29 +649,6 @@ function App({ macHacksOpen }) {
               {link.label}
             </a>
           ))}
-          <span className="login-shell">
-            {isLoginOpen ? (
-              <form className="login-form" onSubmit={logUsername}>
-                <label className="sr-only" htmlFor="username-input">
-                  Your name
-                </label>
-                <input
-                  autoComplete="username"
-                  autoFocus
-                  id="username-input"
-                  onChange={(event) => setUsernameInput(event.target.value)}
-                  placeholder="Your name"
-                  type="text"
-                  value={usernameInput}
-                />
-                <button type="submit">Save</button>
-              </form>
-            ) : (
-              <button className="login-trigger" onClick={openLogin} type="button">
-                {username ? username : "Your name"}
-              </button>
-            )}
-          </span>
           <button
             aria-label={`Switch to ${isDark ? "light" : "dark"} mode`}
             aria-pressed={isDark}
