@@ -714,8 +714,8 @@ function App({ macHacksOpen }) {
             <div className="block c0 hello-block">
               <p className="section-label">About</p>
               <p className="intro-lede">
-                Hi, I used to teach people how to code on a whiteboard, then Microsoft paid me
-                to write it. Now I ask Claude to do it. I also{" "}
+                UW paid me to teach code. Microsoft paid me to write code. I now pay Claude
+                to write code. I also{" "}
                 <a
                   href="https://open.spotify.com/artist/6Jsvb6OyiHyz2kCTWmnz9O?utm_source=chatgpt.com"
                   target="_blank"
