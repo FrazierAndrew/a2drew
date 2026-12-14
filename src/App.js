@@ -735,15 +735,15 @@ function App({ macHacksOpen }) {
             <div className="block c0 hello-block">
               <p className="section-label">About</p>
               <p className="intro-lede">
-                Hi, I used to teach students how to code on a whiteboard, then Microsoft paid me
-                to type it. Currently, I talk to claude and chat. I also{" "}
+                Hi, I used to teach people how to code on a whiteboard, then Microsoft paid me
+                to write it. Now I ask Claude to do it. I also{" "}
                 <a
-                  href="https://open.spotify.com/artist/6Jsvb6OyiHyz2kCTWmnz9O?si=rLtCJy3VQ6WRZgzg3sL9rw"
+                  href="https://open.spotify.com/artist/6Jsvb6OyiHyz2kCTWmnz9O?utm_source=chatgpt.com"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
                   make music
-                </a>
+                </a>.
               </p>
               <p>
                 See my <a href="/Andrew_Resume.pdf">resume</a>.
