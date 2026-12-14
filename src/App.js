@@ -6,6 +6,7 @@ import "./App.css";
 const links = [
   { label: "Resume", href: "/Andrew_Resume.pdf", variant: "primary" },
   { label: "GitHub", href: "https://github.com/FrazierAndrew" },
+  { label: "SoundCloud", href: "https://on.soundcloud.com/8ogtu7DAaGv4znin7H" },
   {
     label: "LinkedIn",
     href: "https://www.linkedin.com/in/andrew-frazier-0219a716a/",
