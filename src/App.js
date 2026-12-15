@@ -618,7 +618,6 @@ function App({ macHacksOpen }) {
             <div>
               <p className="site-kicker">Software &amp; music</p>
               <h1>Andrew Frazier</h1>
-              <p className="site-location">San Francisco, California</p>
             </div>
           </div>
           <div className="site-utilities">

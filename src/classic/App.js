@@ -708,7 +708,7 @@ java.lang.IndexOutOfBoundsException: Index 4 out of bounds for length 4
             <div>
               <p className="site-kicker">a2drew.com / personal home page</p>
               <h1>Andrew Frazier</h1>
-              <p className="site-location">San Francisco · software, music, small experiments</p>
+              <p className="site-location">Software, music, small experiments</p>
             </div>
           </div>
           <div className="site-utilities">
@@ -787,7 +787,7 @@ java.lang.IndexOutOfBoundsException: Index 4 out of bounds for length 4
             <div className="block c0 hello-block">
               <p className="section-label">01 / hello, internet</p>
               <p className="intro-lede">
-                I live in San Francisco, build software, and make music in Ableton.
+                I build software and make music in Ableton.
               </p>
               <p>
                 This is the part portfolio, part notebook version of me: real projects, useful Mac shortcuts, and a few experiments that are more fun than a normal résumé site would allow.
@@ -917,7 +917,7 @@ java.lang.IndexOutOfBoundsException: Index 4 out of bounds for length 4
 
         <hr />
         <p className="footer" id="contact">
-          <span id="bottom">Andrew Frazier · San Francisco · </span>
+          <span id="bottom">Andrew Frazier · </span>
           {links.map((link) => (
             <a href={link.href} key={link.label}>
               [{link.label}]
