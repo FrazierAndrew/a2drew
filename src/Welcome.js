@@ -43,7 +43,7 @@ export default function Welcome() {
         <div>
           <p className="kicker">Small business website help</p>
           <h1>Make it easy to<br/><em>book with you.</em></h1>
-          <p>Hi, I’m Andrew, a software engineer. I help small business owners fix the little things that get in the way of a call, a booking or a visit.</p>
+          <p>Hi, I’m Andrew, a software engineer formerly at Microsoft. I help small business owners fix the little things that get in the way of a call, a booking or a visit.</p>
           <p className="note">Got my email? Just hit reply, or start a new message.</p>
           <Contact/>
         </div>
