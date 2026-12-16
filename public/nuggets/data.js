@@ -13,6 +13,16 @@
 
 window.NUGGETS = [
   {
+    type: "excerpt",
+    title: "Build something",
+    added: "2026-12-15",
+    paragraphs: [
+      "If you feel lost, build something.",
+      "A business. Your body. A skill set. Anything that gives you a reason to learn and focus.",
+      "Don't worry about choosing the right thing, because the right thing isn't chosen, it's discovered by choosing the wrong thing, over and over, until you find the one thing you can't pull yourself away from.",
+    ],
+  },
+  {
     type: "quote",
     title: "Work backward",
     added: "2026-12-08",
