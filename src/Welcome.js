@@ -61,7 +61,7 @@ export default function Welcome() {
         <h2>A bit about me</h2>
         <div><p>I taught coding at UW and wrote software at Microsoft. These days I also build things for fun.</p>
         <p>One personal project is the <a href="/trails/">Heber Trail Atlas</a>. You can search for runs, compare elevation profiles and find the trailhead on a map.</p>
-        <div className="links"><a href="/Andrew_Resume.pdf">Résumé ↗</a><a href="https://github.com/FrazierAndrew">GitHub ↗</a><a href="/?version=previous#work">All projects ↗</a></div></div>
+        <div className="links"><a href="/Andrew_Resume.pdf">Résumé ↗</a><a href="https://github.com/FrazierAndrew">GitHub ↗</a></div></div>
       </section>
       <section className="split" id="reply">
         <h2>Send me a link.</h2>
@@ -69,6 +69,6 @@ export default function Welcome() {
         <a className="address" href={mailto}>{email}</a><Contact/></div>
       </section>
     </main>
-    <footer><strong>Andrew Frazier</strong><a href="/?version=previous#ball">Play with the ball</a><a href="/?version=previous#site">Previous version ↗</a></footer>
+    <footer><strong>Andrew Frazier</strong></footer>
   </div>;
 }
