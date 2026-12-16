@@ -43,7 +43,7 @@ export default function Welcome() {
         <div>
           <p className="kicker">Small business website help</p>
           <h1>Make it easy to<br/><em>book with you.</em></h1>
-          <p>Hi, I’m Andrew, a software engineer. I help small business owners fix the little things that get in the way of a call, a booking or a visit.</p>
+          <p>Hi, I’m Andrew, a software engineer formerly at Microsoft. I help small business owners fix the little things that get in the way of a call, a booking or a visit.</p>
           <p className="note">Got my email? Just hit reply, or start a new message.</p>
           <Contact/>
         </div>
@@ -59,7 +59,7 @@ export default function Welcome() {
       </section>
       <section id="about" className="split">
         <h2>A bit about me</h2>
-        <div><p>I taught coding at UW and wrote software at Microsoft. These days I also <a href="https://open.spotify.com/artist/6Jsvb6OyiHyz2kCTWmnz9O">make music</a> and build things for fun.</p>
+        <div><p>I taught coding at UW and wrote software at Microsoft. These days I also build things for fun.</p>
         <p>One personal project is the <a href="/trails/">Heber Trail Atlas</a>. You can search for runs, compare elevation profiles and find the trailhead on a map.</p>
         <div className="links"><a href="/Andrew_Resume.pdf">Résumé ↗</a><a href="https://github.com/FrazierAndrew">GitHub ↗</a><a href="/?version=previous#work">All projects ↗</a></div></div>
       </section>
