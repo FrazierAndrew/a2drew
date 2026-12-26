@@ -114,6 +114,7 @@ const bucketList = [
   { text: "3 days / 2 nights solo camping", done: false },
   { text: "Learn one impressive magic trick", done: false },
   { text: "Witness someone claim citizens arrest", done: false },
+  { text: "Make the lunk alarm go off at Planet Fitness", done: false },
   {
     text: "Learn the Squirrel Suit",
     done: false,
